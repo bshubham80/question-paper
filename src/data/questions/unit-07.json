@@ -1428,7 +1428,10 @@
       "Margin requirements"
     ],
     "answer": "c",
-    "explanation": "Quantitative (general) credit controls, such as bank rate, CRR, SLR, OMOs and repo, affect the total volume of credit. Margin requirements, moral suasion and direct action are qualitative (selective) tools."
+    "explanation": "Quantitative (general) credit controls, such as bank rate, CRR, SLR, OMOs and repo, affect the total volume of credit. Margin requirements, moral suasion and direct action are qualitative (selective) tools.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u07-076",
@@ -2306,7 +2309,10 @@
       "1, 2 and 3"
     ],
     "answer": "c",
-    "explanation": "Indigenous bankers and moneylenders are typical informal-sector lenders, so statement 3 is wrong."
+    "explanation": "Indigenous bankers and moneylenders are typical informal-sector lenders, so statement 3 is wrong.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u07-123",
@@ -2406,7 +2412,10 @@
     ],
     "answer": "c",
     "code": "A-3, B-1, C-4, D-2",
-    "explanation": "Deepening is growth of the financial sector relative to GDP; disintermediation is direct investing; financial repression (McKinnon-Shaw) is administered controls on finance; inclusion is broad access to services."
+    "explanation": "Deepening is growth of the financial sector relative to GDP; disintermediation is direct investing; financial repression (McKinnon-Shaw) is administered controls on finance; inclusion is broad access to services.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u07-127",
@@ -3574,7 +3583,10 @@
       "Raise the repo rate, sell securities under OMO and raise the CRR"
     ],
     "answer": "d",
-    "explanation": "Containing demand-pull inflation requires reducing liquidity and raising the cost of credit: a higher repo rate, OMO sales that drain bank reserves, and a higher CRR that locks up more funds. Each of the other options includes at least one expansionary action."
+    "explanation": "Containing demand-pull inflation requires reducing liquidity and raising the cost of credit: a higher repo rate, OMO sales that drain bank reserves, and a higher CRR that locks up more funds. Each of the other options includes at least one expansionary action.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u07-186",
@@ -4582,7 +4594,10 @@
       "1, 2 and 3"
     ],
     "answer": "c",
-    "explanation": "Financial inclusion is multi-dimensional (access, usage, quality) and needs literacy; counting branches alone ignores usage and quality, so 3 is incorrect."
+    "explanation": "Financial inclusion is multi-dimensional (access, usage, quality) and needs literacy; counting branches alone ignores usage and quality, so 3 is incorrect.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u07-238",
@@ -6431,7 +6446,10 @@
       "Utmost good faith"
     ],
     "answer": "c",
-    "explanation": "Subrogation lets the insurer step into the insured's shoes after paying the indemnity and recover from the wrongdoer, up to the amount paid. Contribution concerns sharing among insurers, not recovery from third parties."
+    "explanation": "Subrogation lets the insurer step into the insured's shoes after paying the indemnity and recover from the wrongdoer, up to the amount paid. Contribution concerns sharing among insurers, not recovery from third parties.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u07-331",
@@ -6446,7 +6464,10 @@
       "It invests part of the premium in market-linked units"
     ],
     "answer": "a",
-    "explanation": "A term plan is pure protection: the sum assured is paid only on death during the term and nothing is paid on survival. An endowment pays on death during the term or on survival to maturity."
+    "explanation": "A term plan is pure protection: the sum assured is paid only on death during the term and nothing is paid on survival. An endowment pays on death during the term or on survival to maturity.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u07-332",
@@ -6638,7 +6659,10 @@
       "1, 3 and 4 only"
     ],
     "answer": "c",
-    "explanation": "Statements 1 to 3 correctly describe endowment, whole life and annuity plans. A pure term plan pays nothing on survival, so statement 4 is false."
+    "explanation": "Statements 1 to 3 correctly describe endowment, whole life and annuity plans. A pure term plan pays nothing on survival, so statement 4 is false.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u07-343",

@@ -287,7 +287,10 @@
       "2, 3 and 4 only"
     ],
     "answer": "a",
-    "explanation": "Statements 1, 2 and 4 are correct. A longitudinal study observes the same units repeatedly over a period; one observation at a single point in time is a cross-sectional study."
+    "explanation": "Statements 1, 2 and 4 are correct. A longitudinal study observes the same units repeatedly over a period; one observation at a single point in time is a cross-sectional study.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u05-014",
@@ -492,7 +495,10 @@
       "1, 2 and 3"
     ],
     "answer": "b",
-    "explanation": "The normal curve is symmetrical and mesokurtic. It is asymptotic to the X-axis: it approaches but never touches the axis, so statement 3 is false."
+    "explanation": "The normal curve is symmetrical and mesokurtic. It is asymptotic to the X-axis: it approaches but never touches the axis, so statement 3 is false.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u05-025",
@@ -571,7 +577,10 @@
       "90.00%"
     ],
     "answer": "b",
-    "explanation": "About 68.27% of the area lies within μ ± 1σ, 95.45% within μ ± 2σ and 99.73% within μ ± 3σ."
+    "explanation": "About 68.27% of the area lies within μ ± 1σ, 95.45% within μ ± 2σ and 99.73% within μ ± 3σ.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u05-030",
@@ -934,7 +943,10 @@
     ],
     "answer": "a",
     "code": "1-5-2-4-3",
-    "explanation": "The population is defined first, then a list (frame) of its units is obtained. Next the method of selection is chosen and the size fixed, and finally the units are drawn."
+    "explanation": "The population is defined first, then a list (frame) of its units is obtained. Next the method of selection is chosen and the size fixed, and finally the units are drawn.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u05-047",
@@ -1130,7 +1142,10 @@
     ],
     "answer": "d",
     "code": "1-5-2-4-3",
-    "explanation": "The problem is defined first and refined through a literature survey. That leads to working hypotheses, which shape the research design, and data are collected under that design."
+    "explanation": "The problem is defined first and refined through a literature survey. That leads to working hypotheses, which shape the research design, and data are collected under that design.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u05-057",
@@ -3078,7 +3093,10 @@
       "μ only"
     ],
     "answer": "c",
-    "explanation": "The normal curve changes from concave-down to concave-up at x = μ ± σ; the ordinate is maximum at μ."
+    "explanation": "The normal curve changes from concave-down to concave-up at x = μ ± σ; the ordinate is maximum at μ.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u05-156",

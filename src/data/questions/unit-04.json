@@ -31,7 +31,10 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "A is true: this is Gordon's 'bird-in-hand' argument. R is false: the model requires the cost of equity to exceed the growth rate (ke > g), otherwise the price formula breaks down."
+    "explanation": "A is true: this is Gordon's 'bird-in-hand' argument. R is false: the model requires the cost of equity to exceed the growth rate (ke > g), otherwise the price formula breaks down.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u04-003",
@@ -47,7 +50,10 @@
       "24%"
     ],
     "answer": "b",
-    "explanation": "Required return = Rf + β(Rm − Rf) = 6% + 1.5 × (12% − 6%) = 6% + 9% = 15%. 18% wrongly multiplies beta by the whole market return."
+    "explanation": "Required return = Rf + β(Rm − Rf) = 6% + 1.5 × (12% − 6%) = 6% + 9% = 15%. 18% wrongly multiplies beta by the whole market return.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u04-004",
@@ -86,7 +92,10 @@
       "₹64 lakh"
     ],
     "answer": "a",
-    "explanation": "VL = VU + tD = 50 + 0.30 × 20 = 50 + 6 = ₹56 lakh. ₹50 lakh is the MM result without taxes."
+    "explanation": "VL = VU + tD = 50 + 0.30 × 20 = 50 + 6 = ₹56 lakh. ₹50 lakh is the MM result without taxes.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u04-006",
@@ -103,7 +112,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "Both are true, but systematic risk cannot be diversified away because it comes from economy-wide factors that affect all securities. R only says how that risk is measured."
+    "explanation": "Both are true, but systematic risk cannot be diversified away because it comes from economy-wide factors that affect all securities. R only says how that risk is measured.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u04-007",
@@ -157,7 +169,11 @@
       "15%"
     ],
     "answer": "c",
-    "explanation": "D1 = 2 × 1.05 = ₹2.10. Ke = D1/P0 + g = 2.10/42 + 0.05 = 0.05 + 0.05 = 10%. The value 9.76% wrongly uses D0 (2/42 + 5%)."
+    "explanation": "D1 = 2 × 1.05 = ₹2.10. Ke = D1/P0 + g = 2.10/42 + 0.05 = 0.05 + 0.05 = 10%. The value 9.76% wrongly uses D0 (2/42 + 5%).",
+    "pyq": [
+      "June 2019",
+      "December 2022"
+    ]
   },
   {
     "id": "u04-010",
@@ -197,7 +213,11 @@
       "₹85"
     ],
     "answer": "c",
-    "explanation": "P = [D + (r/ke)(E − D)] / ke = [4 + (0.15/0.10)(10 − 4)] / 0.10 = (4 + 9) / 0.10 = ₹130. ₹150 would result only at zero payout."
+    "explanation": "P = [D + (r/ke)(E − D)] / ke = [4 + (0.15/0.10)(10 − 4)] / 0.10 = (4 + 9) / 0.10 = ₹130. ₹150 would result only at zero payout.",
+    "pyq": [
+      "October 2020",
+      "December 2023"
+    ]
   },
   {
     "id": "u04-012",
@@ -294,7 +314,10 @@
       "First raises and then lowers the overall cost of capital"
     ],
     "answer": "b",
-    "explanation": "The NI approach assumes Ke and Kd stay constant with Kd < Ke. More cheap debt therefore lowers the overall cost of capital (Ko) and raises firm value. An unchanged Ko is the NOI view."
+    "explanation": "The NI approach assumes Ke and Kd stay constant with Kd < Ke. More cheap debt therefore lowers the overall cost of capital (Ko) and raises firm value. An unchanged Ko is the NOI view.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u04-017",
@@ -399,7 +422,11 @@
     ],
     "answer": "a",
     "code": "A-3, B-1, C-2, D-4",
-    "explanation": "Under the NI approach Ko falls with debt, under NOI Ko is constant, the traditional approach gives a U-shaped Ko, and the pecking order ranks internal funds, then debt, then equity."
+    "explanation": "Under the NI approach Ko falls with debt, under NOI Ko is constant, the traditional approach gives a U-shaped Ko, and the pecking order ranks internal funds, then debt, then equity.",
+    "pyq": [
+      "June 2019",
+      "December 2019"
+    ]
   },
   {
     "id": "u04-022",
@@ -420,7 +447,10 @@
       "1 and 3 only"
     ],
     "answer": "a",
-    "explanation": "All three statements are correct descriptions of the respective theories."
+    "explanation": "All three statements are correct descriptions of the respective theories.",
+    "pyq": [
+      "December 2023"
+    ]
   },
   {
     "id": "u04-023",
@@ -459,7 +489,11 @@
     ],
     "answer": "b",
     "code": "3-4-1-2",
-    "explanation": "Opportunities are identified first, then evaluated, the best are selected and implemented, and finally a post-completion audit reviews actual performance."
+    "explanation": "Opportunities are identified first, then evaluated, the best are selected and implemented, and finally a post-completion audit reviews actual performance.",
+    "pyq": [
+      "December 2022",
+      "December 2025"
+    ]
   },
   {
     "id": "u04-025",
@@ -547,7 +581,11 @@
     ],
     "answer": "d",
     "code": "A-3, B-4, C-1, D-2",
-    "explanation": "Payback ignores post-recovery cash flows, ARR uses accounting profits, IRR is the rate at which NPV is zero, and PI divides the PV of inflows by the outlay."
+    "explanation": "Payback ignores post-recovery cash flows, ARR uses accounting profits, IRR is the rate at which NPV is zero, and PI divides the PV of inflows by the outlay.",
+    "pyq": [
+      "2021",
+      "December 2025"
+    ]
   },
   {
     "id": "u04-029",
@@ -655,7 +693,10 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "A is true, because cheaper short-term funds lift profits but bring refinancing risk. R is false: financing all current assets from long-term sources is the conservative policy, whereas an aggressive policy uses short-term funds even for part of the permanent current assets."
+    "explanation": "A is true, because cheaper short-term funds lift profits but bring refinancing risk. R is false: financing all current assets from long-term sources is the conservative policy, whereas an aggressive policy uses short-term funds even for part of the permanent current assets.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-034",
@@ -815,7 +856,10 @@
       "Cross-border lease"
     ],
     "answer": "b",
-    "explanation": "In a sale and leaseback the owner raises cash by selling the asset and keeps using it by leasing it back from the buyer."
+    "explanation": "In a sale and leaseback the owner raises cash by selling the asset and keeps using it by leasing it back from the buyer.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u04-042",
@@ -832,7 +876,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Both are true, and R explains A: MM's proof rests on arbitrage (home-made leverage), which removes any difference in value caused by leverage alone."
+    "explanation": "Both are true, and R explains A: MM's proof rests on arbitrage (home-made leverage), which removes any difference in value caused by leverage alone.",
+    "pyq": [
+      "June 2024"
+    ]
   },
   {
     "id": "u04-043",
@@ -891,7 +938,10 @@
       "10.6%"
     ],
     "answer": "b",
-    "explanation": "After-tax Kd = 10% × (1 − 0.30) = 7%. WACC = 0.60 × 15% + 0.40 × 7% = 9% + 2.8% = 11.8%. The value 13.0% ignores the tax shield."
+    "explanation": "After-tax Kd = 10% × (1 − 0.30) = 7%. WACC = 0.60 × 15% + 0.40 × 7% = 9% + 2.8% = 11.8%. The value 13.0% ignores the tax shield.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u04-046",
@@ -975,7 +1025,11 @@
       "1, 2, 3 and 4"
     ],
     "answer": "b",
-    "explanation": "Statements 1, 2 and 4 are correct. Lintner found the opposite of statement 3: firms adjust dividends gradually towards a target payout and avoid frequent changes."
+    "explanation": "Statements 1, 2 and 4 are correct. Lintner found the opposite of statement 3: firms adjust dividends gradually towards a target payout and avoid frequent changes.",
+    "pyq": [
+      "December 2019",
+      "2021"
+    ]
   },
   {
     "id": "u04-050",
@@ -1035,7 +1089,10 @@
     ],
     "answer": "a",
     "code": "A-2, B-3, C-4, D-1",
-    "explanation": "Leading and lagging change the timing of payments, netting offsets intra-group flows, a money market hedge locks the rate through borrowing and lending, and a currency swap exchanges principal and interest in two currencies."
+    "explanation": "Leading and lagging change the timing of payments, netting offsets intra-group flows, a money market hedge locks the rate through borrowing and lending, and a currency swap exchanges principal and interest in two currencies.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u04-053",
@@ -1052,7 +1109,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Both are true, and the different reinvestment assumptions are the standard textbook explanation of the conflict, which shows up when projects differ in scale or in the timing of cash flows."
+    "explanation": "Both are true, and the different reinvestment assumptions are the standard textbook explanation of the conflict, which shows up when projects differ in scale or in the timing of cash flows.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u04-054",
@@ -1133,7 +1193,10 @@
     ],
     "answer": "d",
     "code": "A-4, B-3, C-1, D-2",
-    "explanation": "Baumol trades off the holding and transaction costs of cash, Miller–Orr uses control limits for random cash flows, ABC classifies inventory by value, and an ageing schedule monitors receivables."
+    "explanation": "Baumol trades off the holding and transaction costs of cash, Miller–Orr uses control limits for random cash flows, ABC classifies inventory by value, and an ageing schedule monitors receivables.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u04-057",
@@ -1172,7 +1235,11 @@
       "A is false but R is true"
     ],
     "answer": "d",
-    "explanation": "A is false: under the pecking order, firms prefer internal funds first, then debt, and new equity last. R is true, and this signalling cost is why equity comes last."
+    "explanation": "A is false: under the pecking order, firms prefer internal funds first, then debt, and new equity last. R is true, and this signalling cost is why equity comes last.",
+    "pyq": [
+      "October 2020",
+      "2021"
+    ]
   },
   {
     "id": "u04-059",
@@ -1226,7 +1293,11 @@
       "Maximisation of earnings per share"
     ],
     "answer": "b",
-    "explanation": "Wealth maximisation (maximising the market value of equity) is based on discounted cash flows and therefore considers timing and risk; profit and EPS maximisation ignore both."
+    "explanation": "Wealth maximisation (maximising the market value of equity) is based on discounted cash flows and therefore considers timing and risk; profit and EPS maximisation ignore both.",
+    "pyq": [
+      "October 2020",
+      "2021"
+    ]
   },
   {
     "id": "u04-062",
@@ -1308,7 +1379,10 @@
       "Liquidity decision"
     ],
     "answer": "c",
-    "explanation": "The choice of capital mix (debt-equity) falls under the financing decision; selecting assets is the investment decision and profit distribution the dividend decision."
+    "explanation": "The choice of capital mix (debt-equity) falls under the financing decision; selecting assets is the investment decision and profit distribution the dividend decision.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u04-067",
@@ -1458,7 +1532,11 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "A is true: the firm gets cash from the sale and keeps the use of the asset. R is false: legal ownership passes to the lessor, who leases the asset back."
+    "explanation": "A is true: the firm gets cash from the sale and keeps the use of the asset. R is false: legal ownership passes to the lessor, who leases the asset back.",
+    "pyq": [
+      "June 2019",
+      "June 2023"
+    ]
   },
   {
     "id": "u04-076",
@@ -1542,7 +1620,10 @@
       "1, 2 and 3"
     ],
     "answer": "c",
-    "explanation": "Wealth maximisation is based on discounted cash flows, so statement 1 is false. Statements 2 and 3 are correct."
+    "explanation": "Wealth maximisation is based on discounted cash flows, so statement 1 is false. Statements 2 and 3 are correct.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u04-080",
@@ -1860,7 +1941,10 @@
       "10%"
     ],
     "answer": "d",
-    "explanation": "(1 + nominal) = (1 + real)(1 + inflation); so 1 + real = 1.155 / 1.05 = 1.10, i.e. 10%. Simple subtraction (10.5%) is only an approximation."
+    "explanation": "(1 + nominal) = (1 + real)(1 + inflation); so 1 + real = 1.155 / 1.05 = 1.10, i.e. 10%. Simple subtraction (10.5%) is only an approximation.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u04-094",
@@ -1894,7 +1978,10 @@
       "27%"
     ],
     "answer": "a",
-    "explanation": "Ke = Rf + β(Rm − Rf) = 6 + 1.5 × (14 − 6) = 6 + 12 = 18%."
+    "explanation": "Ke = Rf + β(Rm − Rf) = 6 + 1.5 × (14 − 6) = 6 + 12 = 18%.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u04-096",
@@ -1911,7 +1998,10 @@
       "12.5%"
     ],
     "answer": "d",
-    "explanation": "Weights: 0.5, 0.2, 0.3. After-tax Kd = 10 × 0.7 = 7%. WACC = 0.5 × 16 + 0.2 × 12 + 0.3 × 7 = 8 + 2.4 + 2.1 = 12.5%. Ignoring the tax shield gives 13.4%."
+    "explanation": "Weights: 0.5, 0.2, 0.3. After-tax Kd = 10 × 0.7 = 7%. WACC = 0.5 × 16 + 0.2 × 12 + 0.3 × 7 = 8 + 2.4 + 2.1 = 12.5%. Ignoring the tax shield gives 13.4%.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u04-097",
@@ -2088,7 +2178,10 @@
       "1, 2 and 3"
     ],
     "answer": "b",
-    "explanation": "Preference dividend is not tax-deductible, so no tax adjustment is made to the cost of preference capital; statement 2 is incorrect."
+    "explanation": "Preference dividend is not tax-deductible, so no tax adjustment is made to the cost of preference capital; statement 2 is incorrect.",
+    "pyq": [
+      "June 2024"
+    ]
   },
   {
     "id": "u04-107",
@@ -2152,7 +2245,11 @@
       "1, 2 and 3"
     ],
     "answer": "b",
-    "explanation": "CAPM uses beta, a measure of systematic risk, not total standard deviation; statement 1 is false. Statements 2 and 3 are correct."
+    "explanation": "CAPM uses beta, a measure of systematic risk, not total standard deviation; statement 1 is false. Statements 2 and 3 are correct.",
+    "pyq": [
+      "June 2019",
+      "December 2022"
+    ]
   },
   {
     "id": "u04-110",
@@ -2202,7 +2299,11 @@
     ],
     "answer": "c",
     "code": "A-2, B-1, C-3, D-4",
-    "explanation": "EAR = (1 + i/m)^m − 1; perpetuity PV = C / r; irredeemable Kd = I(1 − t) / NP; CAPM Ke = Rf + β(Rm − Rf)."
+    "explanation": "EAR = (1 + i/m)^m − 1; perpetuity PV = C / r; irredeemable Kd = I(1 − t) / NP; CAPM Ke = Rf + β(Rm − Rf).",
+    "pyq": [
+      "June 2024",
+      "December 2025"
+    ]
   },
   {
     "id": "u04-112",
@@ -2260,7 +2361,10 @@
     ],
     "answer": "d",
     "code": "A-2, B-4, C-1, D-3",
-    "explanation": "Discounting converts future to present value; compounding grows a present sum; an annuity due has payments at the start of each period; a perpetuity continues forever."
+    "explanation": "Discounting converts future to present value; compounding grows a present sum; an annuity due has payments at the start of each period; a perpetuity continues forever.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-114",
@@ -2499,7 +2603,10 @@
       "Wait for the levered firm to issue bonus shares"
     ],
     "answer": "c",
-    "explanation": "This arbitrage using 'homemade leverage' continues until the two firms' values are equal, so firm value is independent of capital structure."
+    "explanation": "This arbitrage using 'homemade leverage' continues until the two firms' values are equal, so firm value is independent of capital structure.",
+    "pyq": [
+      "June 2024"
+    ]
   },
   {
     "id": "u04-126",
@@ -2583,7 +2690,10 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "A is true. R is false: under NOI the cost of equity rises with leverage so that it exactly offsets the cheaper debt and keeps the overall cost of capital constant."
+    "explanation": "A is true. R is false: under NOI the cost of equity rises with leverage so that it exactly offsets the cheaper debt and keeps the overall cost of capital constant.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u04-131",
@@ -2760,7 +2870,10 @@
       "1, 2 and 3"
     ],
     "answer": "c",
-    "explanation": "DFL = EBIT / EBT (not EBIT / contribution), so statement 2 is wrong; statements 1 and 3 are correct."
+    "explanation": "DFL = EBIT / EBT (not EBIT / contribution), so statement 2 is wrong; statements 1 and 3 are correct.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-140",
@@ -2818,7 +2931,10 @@
     ],
     "answer": "a",
     "code": "A-4, B-1, C-3, D-2",
-    "explanation": "Trade-off: tax benefit versus distress cost; agency: free cash flow and conflicts; signalling: debt as confidence signal; MM with tax: value increases by tD."
+    "explanation": "Trade-off: tax benefit versus distress cost; agency: free cash flow and conflicts; signalling: debt as confidence signal; MM with tax: value increases by tD.",
+    "pyq": [
+      "December 2023"
+    ]
   },
   {
     "id": "u04-142",
@@ -2848,7 +2964,10 @@
     ],
     "answer": "b",
     "code": "A-4, B-2, C-1, D-3",
-    "explanation": "Contribution = 6 lakh; EBIT = 3 lakh; EBT = 2 lakh. DOL = 6/3 = 2.0; DFL = 3/2 = 1.5; DCL = 2.0 × 1.5 = 3.0; financial break-even EBIT = interest = ₹1 lakh."
+    "explanation": "Contribution = 6 lakh; EBIT = 3 lakh; EBT = 2 lakh. DOL = 6/3 = 2.0; DFL = 3/2 = 1.5; DCL = 2.0 × 1.5 = 3.0; financial break-even EBIT = interest = ₹1 lakh.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-143",
@@ -3037,7 +3156,10 @@
       "20%"
     ],
     "answer": "d",
-    "explanation": "Average investment = (5,00,000 + 1,00,000) / 2 = ₹3,00,000. ARR = 60,000 / 3,00,000 = 20%. Using the initial investment would give 12%."
+    "explanation": "Average investment = (5,00,000 + 1,00,000) / 2 = ₹3,00,000. ARR = 60,000 / 3,00,000 = 20%. Using the initial investment would give 12%.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u04-152",
@@ -3138,7 +3260,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Both are true; because later cash flows are ignored, long-lived projects with large late inflows are undervalued, so quick-return projects look better."
+    "explanation": "Both are true; because later cash flows are ignored, long-lived projects with large late inflows are undervalued, so quick-return projects look better.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u04-158",
@@ -3172,7 +3297,10 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "A is true (value additivity of NPV). R is false: IRR is a rate and is not additive across projects."
+    "explanation": "A is true (value additivity of NPV). R is false: IRR is a rate and is not additive across projects.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u04-160",
@@ -3265,7 +3393,10 @@
       "1, 2 and 3"
     ],
     "answer": "b",
-    "explanation": "ARR uses accounting profit, not cash flow; statement 1 is incorrect. Statements 2 and 3 are correct."
+    "explanation": "ARR uses accounting profit, not cash flow; statement 1 is incorrect. Statements 2 and 3 are correct.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u04-165",
@@ -3286,7 +3417,11 @@
       "1 and 3 only"
     ],
     "answer": "d",
-    "explanation": "A positive NPV at the cost of capital means IRR exceeds the cost of capital; statement 2 is incorrect."
+    "explanation": "A positive NPV at the cost of capital means IRR exceeds the cost of capital; statement 2 is incorrect.",
+    "pyq": [
+      "2021",
+      "December 2025"
+    ]
   },
   {
     "id": "u04-166",
@@ -3379,7 +3514,10 @@
     ],
     "answer": "a",
     "code": "A-3, B-4, C-1, D-2",
-    "explanation": "RADR adds a premium to the discount rate; the CE method scales cash flows to certain amounts; CV is risk per unit of return; SD is an absolute measure of dispersion."
+    "explanation": "RADR adds a premium to the discount rate; the CE method scales cash flows to certain amounts; CV is risk per unit of return; SD is an absolute measure of dispersion.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-170",
@@ -3489,7 +3627,10 @@
     ],
     "answer": "d",
     "code": "3-4-1-2",
-    "explanation": "Cash flows are estimated first, a discount rate chosen, NPV computed and the decision rule applied last."
+    "explanation": "Cash flows are estimated first, a discount rate chosen, NPV computed and the decision rule applied last.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u04-174",
@@ -3592,7 +3733,11 @@
       "₹150"
     ],
     "answer": "d",
-    "explanation": "P = [D + (r/ke)(E − D)] / ke = [5 + (0.20/0.10)(5)] / 0.10 = (5 + 10)/0.10 = ₹150."
+    "explanation": "P = [D + (r/ke)(E − D)] / ke = [5 + (0.20/0.10)(5)] / 0.10 = (5 + 10)/0.10 = ₹150.",
+    "pyq": [
+      "October 2020",
+      "December 2023"
+    ]
   },
   {
     "id": "u04-179",
@@ -3693,7 +3838,10 @@
       "40% and 4%"
     ],
     "answer": "b",
-    "explanation": "Dividend yield = DPS / market price = 8/200 = 4%. Payout ratio = DPS / EPS = 8/20 = 40%."
+    "explanation": "Dividend yield = DPS / market price = 8/200 = 4%. Payout ratio = DPS / EPS = 8/20 = 40%.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u04-185",
@@ -3759,7 +3907,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "A is true because retaining earnings at r < ke lowers value. R is also a true assumption of the model, but it is not why distribution is preferable; the reason is the return shortfall against ke."
+    "explanation": "A is true because retaining earnings at r < ke lowers value. R is also a true assumption of the model, but it is not why distribution is preferable; the reason is the return shortfall against ke.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-189",
@@ -3793,7 +3944,10 @@
       "A is false but R is true"
     ],
     "answer": "d",
-    "explanation": "A is false: MM argue that payout does not affect share price in perfect markets. R correctly states the core of their irrelevance theory."
+    "explanation": "A is false: MM argue that payout does not affect share price in perfect markets. R correctly states the core of their irrelevance theory.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u04-191",
@@ -3848,7 +4002,10 @@
       "1 and 3 only"
     ],
     "answer": "c",
-    "explanation": "1 and 2 are features of the model (g = b × r). 3 is wrong: when r < ke, a higher payout raises the price; when r > ke, a lower payout raises it."
+    "explanation": "1 and 2 are features of the model (g = b × r). 3 is wrong: when r < ke, a higher payout raises the price; when r > ke, a lower payout raises it.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u04-194",
@@ -4011,7 +4168,10 @@
     ],
     "answer": "d",
     "code": "A-3, B-1, C-4, D-2",
-    "explanation": "Each concept is paired with its standard textbook meaning."
+    "explanation": "Each concept is paired with its standard textbook meaning.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u04-201",
@@ -4115,7 +4275,10 @@
     ],
     "answer": "d",
     "code": "3-2-4-1",
-    "explanation": "Dividends are a residual: first fix the investments, then the equity portion, then retain earnings to meet it, and pay out what is left."
+    "explanation": "Dividends are a residual: first fix the investments, then the equity portion, then retain earnings to meet it, and pay out what is left.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u04-205",
@@ -4139,7 +4302,10 @@
     ],
     "answer": "c",
     "code": "2-4-1-3",
-    "explanation": "P = [D + 0.5(10 − D)] / 0.10 = 50 + 5D. D = 0 gives ₹50; D = 2.5 gives ₹62.5; D = 5 gives ₹75; D = 10 gives ₹100. Price rises with payout when r < ke."
+    "explanation": "P = [D + 0.5(10 − D)] / 0.10 = 50 + 5D. D = 0 gives ₹50; D = 2.5 gives ₹62.5; D = 5 gives ₹75; D = 10 gives ₹100. Price rises with payout when r < ke.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-206",
@@ -4258,7 +4424,10 @@
       "A has the higher relative risk (0.6 against 0.8)"
     ],
     "answer": "c",
-    "explanation": "CV = SD / expected return. A = 9/15 = 0.6 and B = 16/20 = 0.8. A bears less risk per unit of return."
+    "explanation": "CV = SD / expected return. A = 9/15 = 0.6 and B = 16/20 = 0.8. A bears less risk per unit of return.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-213",
@@ -4324,7 +4493,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Low correlation among firm-specific outcomes is exactly why diversification cancels unsystematic risk, so R explains A."
+    "explanation": "Low correlation among firm-specific outcomes is exactly why diversification cancels unsystematic risk, so R explains A.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u04-217",
@@ -4341,7 +4513,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "A is true and R is a true CAPM assumption, but the borrowing-and-lending assumption does not explain why higher risk requires a higher return; risk aversion does."
+    "explanation": "A is true and R is a true CAPM assumption, but the borrowing-and-lending assumption does not explain why higher risk requires a higher return; risk aversion does.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u04-218",
@@ -4358,7 +4533,10 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "A is true because unsystematic risk can be diversified away at no cost. R is false: beta measures only systematic (market) risk; total risk is measured by standard deviation."
+    "explanation": "A is true because unsystematic risk can be diversified away at no cost. R is false: beta measures only systematic (market) risk; total risk is measured by standard deviation.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u04-219",
@@ -4954,7 +5132,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "Both are true statements about exposure management, but netting is a separate technique and does not explain how leading and lagging works."
+    "explanation": "Both are true statements about exposure management, but netting is a separate technique and does not explain how leading and lagging works.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u04-249",
@@ -5076,7 +5257,10 @@
       "1 and 3 only"
     ],
     "answer": "b",
-    "explanation": "Leading and lagging is an internal technique that changes the timing of payments and needs no forward contract. Statements 2 and 3 are correct."
+    "explanation": "Leading and lagging is an internal technique that changes the timing of payments and needs no forward contract. Statements 2 and 3 are correct.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u04-255",
@@ -5922,7 +6106,10 @@
       "₹11,000"
     ],
     "answer": "d",
-    "explanation": "Z − L = [(3/4) × 320 × 10,000 ÷ 0.0003]^(1/3) = [8,000,000,000]^(1/3) = ₹2,000. Return point Z = 5,000 + 2,000 = ₹7,000. Upper limit H = 3Z − 2L = 21,000 − 10,000 = ₹11,000 (spread of ₹6,000 above the lower limit). ₹7,000 is the return point."
+    "explanation": "Z − L = [(3/4) × 320 × 10,000 ÷ 0.0003]^(1/3) = [8,000,000,000]^(1/3) = ₹2,000. Return point Z = 5,000 + 2,000 = ₹7,000. Upper limit H = 3Z − 2L = 21,000 − 10,000 = ₹11,000 (spread of ₹6,000 above the lower limit). ₹7,000 is the return point.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u04-295",
@@ -6091,7 +6278,10 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "The matching approach matches the maturity of financing with the life of the asset: permanent working capital is financed by long-term funds and temporary working capital by short-term sources such as bank credit and trade credit. R is therefore false."
+    "explanation": "The matching approach matches the maturity of financing with the life of the asset: permanent working capital is financed by long-term funds and temporary working capital by short-term sources such as bank credit and trade credit. R is therefore false.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-305",
@@ -6252,7 +6442,10 @@
       "2, 3 and 4 only"
     ],
     "answer": "c",
-    "explanation": "Statements 1, 2 and 4 are correct. Under the aggressive approach part of permanent working capital is financed from short-term sources, which is why it is riskier; statement 3 is wrong."
+    "explanation": "Statements 1, 2 and 4 are correct. Under the aggressive approach part of permanent working capital is financed from short-term sources, which is why it is riskier; statement 3 is wrong.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u04-313",
@@ -6566,7 +6759,10 @@
       "₹51.50"
     ],
     "answer": "a",
-    "explanation": "Expected spot = 51.50 × (1.06 ÷ 1.03) = 50 × 1.06 = ₹53.00. The currency of the higher-inflation country (the rupee) is expected to depreciate. ₹54.59 ignores foreign inflation and ₹50.04 inverts the ratio."
+    "explanation": "Expected spot = 51.50 × (1.06 ÷ 1.03) = 50 × 1.06 = ₹53.00. The currency of the higher-inflation country (the rupee) is expected to depreciate. ₹54.59 ignores foreign inflation and ₹50.04 inverts the ratio.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u04-327",
@@ -6666,7 +6862,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "Both are true. The International Fisher effect concerns the expected future spot rate (nominal rate differentials reflecting expected inflation differentials), whereas covered interest parity concerns the forward rate. R is a related but separate relationship and does not explain A."
+    "explanation": "Both are true. The International Fisher effect concerns the expected future spot rate (nominal rate differentials reflecting expected inflation differentials), whereas covered interest parity concerns the forward rate. R is a related but separate relationship and does not explain A.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u04-333",
@@ -6895,7 +7094,10 @@
     ],
     "answer": "c",
     "code": "A-4, B-2, C-1, D-3",
-    "explanation": "Absolute PPP gives the level of the rate from price levels, relative PPP the change from the inflation differential, interest rate parity the forward premium or discount from the interest differential, and the International Fisher effect the expected spot change from the interest differential."
+    "explanation": "Absolute PPP gives the level of the rate from price levels, relative PPP the change from the inflation differential, interest rate parity the forward premium or discount from the interest differential, and the International Fisher effect the expected spot change from the interest differential.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u04-344",
@@ -7077,5 +7279,175 @@
     "answer": "a",
     "code": "3-4-1-2",
     "explanation": "The subsidiary first earns operating cash flow, pays host corporate tax, then remits a dividend from which withholding tax is deducted in the host country, and the net amount is converted into the parent's currency."
+  },
+  {
+    "id": "u04-351",
+    "unit": 4,
+    "topic": "u04-t06",
+    "type": "mcq",
+    "numerical": true,
+    "stem": "A share sells for ₹150, of which ₹50 is the present value of its growth opportunities (PVGO). If the equity capitalisation rate is 12 per cent, what is the company's earnings per share?",
+    "options": [
+      "₹18",
+      "₹12",
+      "₹6",
+      "₹24"
+    ],
+    "answer": "b",
+    "explanation": "Price = EPS ÷ k + PVGO, so EPS = (150 − 50) × 0.12 = ₹12. ₹18 wrongly capitalises the whole price; ₹6 capitalises only the PVGO.",
+    "pyq": [
+      "June 2024"
+    ]
+  },
+  {
+    "id": "u04-352",
+    "unit": 4,
+    "topic": "u04-t08",
+    "type": "mcq",
+    "stem": "According to the trilemma (impossible trinity) of international finance, a country cannot have all three of which of the following at the same time?",
+    "options": [
+      "Fixed exchange rate, balanced current account and low inflation",
+      "Free capital mobility, fiscal surplus and independent monetary policy",
+      "Fixed exchange rate, free capital mobility and independent monetary policy",
+      "Floating exchange rate, capital controls and fiscal discipline"
+    ],
+    "answer": "c",
+    "explanation": "The trilemma (from the Mundell–Fleming model) says a country can pick only two of a fixed exchange rate, free movement of capital and an independent monetary policy. With free capital flows and a peg, for instance, interest rates must follow the anchor country's.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u04-353",
+    "unit": 4,
+    "topic": "u04-t08",
+    "type": "mcq",
+    "stem": "The foreign currency that a central bank buys and sells in the foreign exchange market to hold its own currency's exchange rate at the desired level is known as the:",
+    "options": [
+      "Invoicing currency",
+      "Settlement currency",
+      "Cross currency",
+      "Intervention currency"
+    ],
+    "answer": "d",
+    "explanation": "The intervention currency, usually the US dollar, is the currency against which the domestic currency's rate is quoted and defended (under Bretton Woods, par values were kept against the dollar). An invoicing currency is the one exports are billed in, and a settlement currency the one payment is made in.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u04-354",
+    "unit": 4,
+    "topic": "u04-t07",
+    "type": "statements",
+    "stem": "Consider the following statements about the assumptions of the Black–Scholes option pricing model:",
+    "items": [
+      "The price of the underlying share is log-normally distributed, so its continuously compounded returns are normally distributed.",
+      "The option can be exercised at any time before its expiry date.",
+      "The risk-free interest rate and the volatility of the share's returns stay constant over the life of the option.",
+      "No dividends are paid on the underlying share during the life of the option."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 3 and 4 only",
+      "1, 2 and 3 only",
+      "2, 3 and 4 only",
+      "1 and 4 only"
+    ],
+    "answer": "a",
+    "explanation": "Black–Scholes values a European option (exercisable only at expiry), so statement 2 is wrong. It assumes log-normal share prices, a constant risk-free rate and volatility, and no dividends during the option's life.",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u04-355",
+    "unit": 4,
+    "topic": "u04-t07",
+    "type": "mcq",
+    "stem": "In a securitisation, the pool of receivables sold to the special purpose vehicle is fixed at the outset, no new receivables are bought, and investors are repaid as the underlying loans are paid off. This structure is called a:",
+    "options": [
+      "Revolving structure",
+      "Amortising structure",
+      "Master trust structure",
+      "Synthetic structure"
+    ],
+    "answer": "b",
+    "explanation": "In an amortising structure the collateral stays fixed for the life of the deal and principal collections pass straight to investors. In a revolving structure collections are used to buy fresh receivables, so the pool is replenished.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u04-356",
+    "unit": 4,
+    "topic": "u04-t09",
+    "type": "statements",
+    "stem": "Which of the following are problems that stand in the way of optimal international portfolio diversification?",
+    "items": [
+      "Unfavourable movements in exchange rates that erode returns on foreign securities",
+      "Market frictions such as transaction costs, taxes and capital controls",
+      "Manipulation of security prices in thinly regulated foreign markets",
+      "Unequal access to company information for foreign and local investors",
+      "Less than perfect correlation between returns on different national stock markets"
+    ],
+    "prompt": "Choose the correct option:",
+    "options": [
+      "1, 2 and 3 only",
+      "2, 3, 4 and 5 only",
+      "1, 3, 4 and 5 only",
+      "1, 2, 3 and 4 only"
+    ],
+    "answer": "d",
+    "explanation": "Currency risk, market frictions, price manipulation and information asymmetry all reduce the gains from investing abroad. Low correlation between national markets is the very reason international diversification lowers risk, so item 5 is not a problem.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u04-357",
+    "unit": 4,
+    "topic": "u04-t01",
+    "type": "ar",
+    "stem": "Assertion (A): A firm should buy an asset rather than lease it when the equivalent annual cost of owning and operating the asset is lower than the best lease rental it can obtain.",
+    "reason": "Reason (R): A lessor may be able to quote a rental below the user's own cost of ownership when it can use depreciation tax shields that the user cannot fully absorb.",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "b",
+    "explanation": "A is true: the equivalent annual cost turns the present value of owning into a level yearly figure comparable with a lease rental, and the cheaper option is chosen. R is also true and explains why leasing can sometimes win, but it does not explain the decision rule in A.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u04-358",
+    "unit": 4,
+    "topic": "u04-t07",
+    "type": "sequencing",
+    "stem": "Arrange the following steps in applying the Arbitrage Pricing Theory (APT) to estimate a security's expected return in the correct order:",
+    "items": [
+      "Estimate the risk premium attached to each factor",
+      "Identify the macroeconomic factors that drive security returns",
+      "Compute the expected return as the risk-free rate plus the sum of each factor sensitivity times its risk premium",
+      "Estimate the security's sensitivity to each factor"
+    ],
+    "prompt": "Choose the correct sequence:",
+    "options": [
+      "2-1-4-3",
+      "4-2-1-3",
+      "2-4-1-3",
+      "2-4-3-1"
+    ],
+    "answer": "c",
+    "code": "2-4-1-3",
+    "explanation": "The factors are identified first, then the security's sensitivities (factor betas) to them are estimated, then the risk premium for each factor, and finally these are combined: E(R) = Rf + Σ βi × premium i.",
+    "pyq": [
+      "October 2020"
+    ]
   }
 ]

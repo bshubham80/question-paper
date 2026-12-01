@@ -6,6 +6,13 @@ const LIST_I = ["A", "B", "C", "D", "E", "F"];
 export function QuestionBody({ q, number }: { q: ExamQuestion; number: number }) {
   return (
     <div className="font-serif text-[16px] leading-relaxed sm:text-[17px]">
+      {q.pyq?.length ? (
+        <p data-testid="pyq-badge" className="mb-2 font-sans text-xs">
+          <span className="rounded-full bg-review-soft px-2.5 py-0.5 font-medium text-review">
+            Previous year · {q.pyq.join(", ")}
+          </span>
+        </p>
+      ) : null}
       <p className="font-semibold">
         <span className="mr-1.5">Q{number}.</span>
         {q.stem}

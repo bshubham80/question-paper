@@ -960,7 +960,10 @@
     ],
     "answer": "c",
     "code": "A-2, B-1, C-4, D-3",
-    "explanation": "Ind AS 7 covers cash flows, Ind AS 12 income taxes, Ind AS 38 intangible assets, and Ind AS 110 consolidated financial statements."
+    "explanation": "Ind AS 7 covers cash flows, Ind AS 12 income taxes, Ind AS 38 intangible assets, and Ind AS 110 consolidated financial statements.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u02-048",
@@ -4217,7 +4220,10 @@
       "Nil"
     ],
     "answer": "b",
-    "explanation": "Recoverable amount is the higher of fair value less costs of disposal (7,50,000) and value in use (8,20,000), i.e. ₹8,20,000. Impairment loss = 10,00,000 − 8,20,000 = ₹1,80,000."
+    "explanation": "Recoverable amount is the higher of fair value less costs of disposal (7,50,000) and value in use (8,20,000), i.e. ₹8,20,000. Impairment loss = 10,00,000 − 8,20,000 = ₹1,80,000.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u02-209",
@@ -4572,7 +4578,10 @@
     ],
     "answer": "c",
     "code": "A-1, B-4, C-2, D-3",
-    "explanation": "Ind AS 19 is employee benefits, 21 foreign exchange rates, 23 borrowing costs and 24 related party disclosures."
+    "explanation": "Ind AS 19 is employee benefits, 21 foreign exchange rates, 23 borrowing costs and 24 related party disclosures.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u02-228",
@@ -4783,7 +4792,10 @@
       "₹2,80,000"
     ],
     "answer": "a",
-    "explanation": "Contribution = 8,00,000 − 5,20,000 = ₹2,80,000. P/V ratio = 2,80,000 ÷ 8,00,000 = 35%. Break-even sales = fixed costs ÷ P/V ratio = 1,40,000 ÷ 0.35 = ₹4,00,000."
+    "explanation": "Contribution = 8,00,000 − 5,20,000 = ₹2,80,000. P/V ratio = 2,80,000 ÷ 8,00,000 = 35%. Break-even sales = fixed costs ÷ P/V ratio = 1,40,000 ÷ 0.35 = ₹4,00,000.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u02-237",
@@ -5224,7 +5236,10 @@
     ],
     "answer": "c",
     "code": "A-1, B-4, C-2, D-3",
-    "explanation": "Break-even sales = 60,000 ÷ P/V ratio: 20% gives ₹3,00,000; 25% gives ₹2,40,000; 30% gives ₹2,00,000; 40% gives ₹1,50,000."
+    "explanation": "Break-even sales = 60,000 ÷ P/V ratio: 20% gives ₹3,00,000; 25% gives ₹2,40,000; 30% gives ₹2,00,000; 40% gives ₹1,50,000.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u02-259",
@@ -6118,7 +6133,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "Both statements are correct. The written form of the report has no bearing on the condition under which an unmodified opinion is given, so R does not explain A."
+    "explanation": "Both statements are correct. The written form of the report has no bearing on the condition under which an unmodified opinion is given, so R does not explain A.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u02-304",
@@ -7109,5 +7127,24 @@
     "answer": "d",
     "code": "2-4-3-1",
     "explanation": "The objective comes first, then the data are extracted and checked, the tests are run, and the flagged exceptions are investigated at the end."
+  },
+  {
+    "id": "u02-351",
+    "unit": 2,
+    "topic": "u02-t02",
+    "type": "mcq",
+    "numerical": true,
+    "stem": "X, Y and Z shared profits in the ratio 5 : 3 : 2. X died, and after all adjustments the capitals of Y and Z stood at ₹4,10,000 and ₹2,90,000. Y and Z decided to adjust their capitals in their new profit-sharing ratio on the basis of their total capital, by opening current accounts. Z's adjusted capital will be:",
+    "options": [
+      "₹2,33,333",
+      "₹2,90,000",
+      "₹2,80,000",
+      "₹4,20,000"
+    ],
+    "answer": "c",
+    "explanation": "The survivors keep their old relative ratio, 3 : 2. Total capital ₹7,00,000 gives Y ₹4,20,000 and Z ₹2,80,000; Z's surplus ₹10,000 is credited to Z's current account and Y's shortfall ₹10,000 is debited to Y's current account.",
+    "pyq": [
+      "December 2025"
+    ]
   }
 ]

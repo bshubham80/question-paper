@@ -422,7 +422,10 @@
       "Setting up a unit in an area eligible for a tax holiday"
     ],
     "answer": "b",
-    "explanation": "Suppressing sales is an illegal concealment of income, i.e., evasion. The other options use choices and incentives the law itself provides, i.e., tax planning."
+    "explanation": "Suppressing sales is an illegal concealment of income, i.e., evasion. The other options use choices and incentives the law itself provides, i.e., tax planning.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u10-023",
@@ -513,7 +516,10 @@
       "₹3,04,000"
     ],
     "answer": "b",
-    "explanation": "Tax = 30% × 10,00,000 = 3,00,000; cess = 4% × 3,00,000 = 12,000; total = ₹3,12,000. (₹3,40,000 wrongly applies 4% to income.)"
+    "explanation": "Tax = 30% × 10,00,000 = 3,00,000; cess = 4% × 3,00,000 = 12,000; total = ₹3,12,000. (₹3,40,000 wrongly applies 4% to income.)",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u10-027",
@@ -609,7 +615,10 @@
       "A is false but R is true"
     ],
     "answer": "d",
-    "explanation": "A is false: evasion is illegal, whereas avoidance complies with the letter of the law (though against its spirit). R is true: GAAR lets authorities disregard impermissible avoidance arrangements and deny the tax benefit."
+    "explanation": "A is false: evasion is illegal, whereas avoidance complies with the letter of the law (though against its spirit). R is true: GAAR lets authorities disregard impermissible avoidance arrangements and deny the tax benefit.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u10-032",
@@ -888,7 +897,10 @@
     ],
     "answer": "d",
     "code": "A-4, B-3, C-1, D-2",
-    "explanation": "Tax planning uses intended incentives; avoidance exploits loopholes against the spirit of the law; evasion is illegal concealment; tax management covers compliance such as returns, TDS and records."
+    "explanation": "Tax planning uses intended incentives; avoidance exploits loopholes against the spirit of the law; evasion is illegal concealment; tax management covers compliance such as returns, TDS and records.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u10-045",
@@ -4456,7 +4468,10 @@
       "1 and 4 only"
     ],
     "answer": "d",
-    "explanation": "Companies and firms are simply resident or non-resident, and ordinary residence is a sub-classification of resident persons (1 and 4 correct). The days of stay need not be continuous (2 wrong), and residential status is fixed once for the person for the year, not source by source (3 wrong)."
+    "explanation": "Companies and firms are simply resident or non-resident, and ordinary residence is a sub-classification of resident persons (1 and 4 correct). The days of stay need not be continuous (2 wrong), and residential status is fixed once for the person for the year, not source by source (3 wrong).",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u10-225",
@@ -5953,7 +5968,10 @@
       "₹2,28,800"
     ],
     "answer": "d",
-    "explanation": "Surcharge = 10% × 2,00,000 = 20,000; tax plus surcharge = 2,20,000; cess = 4% × 2,20,000 = 8,800; total = ₹2,28,800. ₹2,28,000 wrongly levies cess on the tax alone (8,000)."
+    "explanation": "Surcharge = 10% × 2,00,000 = 20,000; tax plus surcharge = 2,20,000; cess = 4% × 2,20,000 = 8,800; total = ₹2,28,800. ₹2,28,000 wrongly levies cess on the tax alone (8,000).",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u10-297",
@@ -6002,7 +6020,10 @@
       "A deduction from Indian tax on that income at the lower of the Indian rate and the foreign rate"
     ],
     "answer": "d",
-    "explanation": "Where no treaty exists, the Act itself gives unilateral relief: a deduction from Indian tax at the lower of the Indian rate and the foreign rate on the doubly taxed income. Treaty relief applies only where an agreement exists."
+    "explanation": "Where no treaty exists, the Act itself gives unilateral relief: a deduction from Indian tax at the lower of the Indian rate and the foreign rate on the doubly taxed income. Treaty relief applies only where an agreement exists.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u10-300",
@@ -6383,7 +6404,10 @@
     ],
     "answer": "b",
     "code": "A-2, B-3, C-1, D-4",
-    "explanation": "Marginal relief caps the extra tax at the extra income above the surcharge threshold (A-2); book profit is the base for the partners' remuneration limit (B-3); unilateral relief applies where there is no treaty (C-1); amounts are rounded to the nearest ten rupees (D-4)."
+    "explanation": "Marginal relief caps the extra tax at the extra income above the surcharge threshold (A-2); book profit is the base for the partners' remuneration limit (B-3); unilateral relief applies where there is no treaty (C-1); amounts are rounded to the nearest ten rupees (D-4).",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u10-318",

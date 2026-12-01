@@ -286,7 +286,10 @@
     ],
     "answer": "b",
     "code": "2-3-4-1",
-    "explanation": "Communication of a proposal is complete when it reaches the offeree; acceptance is complete against the proposer when posted, and against the acceptor when it reaches the proposer (Section 4)."
+    "explanation": "Communication of a proposal is complete when it reaches the offeree; acceptance is complete against the proposer when posted, and against the acceptor when it reaches the proposer (Section 4).",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u09-015",
@@ -360,7 +363,10 @@
     ],
     "answer": "c",
     "code": "3-4-2-1",
-    "explanation": "Indian Contract Act 1872, Negotiable Instruments Act 1881, Sale of Goods Act 1930 and Indian Partnership Act 1932."
+    "explanation": "Indian Contract Act 1872, Negotiable Instruments Act 1881, Sale of Goods Act 1930 and Indian Partnership Act 1932.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u09-019",
@@ -515,7 +521,10 @@
     ],
     "answer": "d",
     "code": "3-4-2-1",
-    "explanation": "Appeals lie from the District Commission to the State Commission, from there to the National Commission and finally to the Supreme Court."
+    "explanation": "Appeals lie from the District Commission to the State Commission, from there to the National Commission and finally to the Supreme Court.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u09-027",
@@ -595,7 +604,10 @@
       "Goods remain at the seller's risk until delivery"
     ],
     "answer": "c",
-    "explanation": "Caveat emptor means the buyer must satisfy himself about the goods; 'no one can give a better title than he has' is the separate nemo dat rule."
+    "explanation": "Caveat emptor means the buyer must satisfy himself about the goods; 'no one can give a better title than he has' is the separate nemo dat rule.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u09-031",
@@ -764,7 +776,10 @@
     ],
     "answer": "a",
     "code": "A-4, B-2, C-1, D-3",
-    "explanation": "These are the standard implied conditions (title, description, sample) and the implied warranty of quiet possession."
+    "explanation": "These are the standard implied conditions (title, description, sample) and the implied warranty of quiet possession.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u09-039",
@@ -961,7 +976,10 @@
       "2 and 3 only"
     ],
     "answer": "a",
-    "explanation": "Statements 1 and 3 are correct. 'Goods' means every kind of movable property other than actionable claims and money."
+    "explanation": "Statements 1 and 3 are correct. 'Goods' means every kind of movable property other than actionable claims and money.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u09-049",
@@ -1058,7 +1076,10 @@
       "1 and 3 only"
     ],
     "answer": "d",
-    "explanation": "Statements 1 and 3 are correct. GST on petroleum crude, diesel, petrol, natural gas and ATF will apply only from a date recommended by the GST Council; till then they remain outside GST levy."
+    "explanation": "Statements 1 and 3 are correct. GST on petroleum crude, diesel, petrol, natural gas and ATF will apply only from a date recommended by the GST Council; till then they remain outside GST levy.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u09-054",
@@ -1184,7 +1205,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Section 25 makes agreements without consideration void but excepts a promise to compensate for something voluntarily done for the promisor; that exception is exactly why A holds, so R explains A."
+    "explanation": "Section 25 makes agreements without consideration void but excepts a promise to compensate for something voluntarily done for the promisor; that exception is exactly why A holds, so R explains A.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u09-060",
@@ -1351,7 +1375,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Since the minor's agreement is void from the beginning, nothing exists to be ratified, and consideration for the ratifying promise would be past consideration. R explains A."
+    "explanation": "Since the minor's agreement is void from the beginning, nothing exists to be ratified, and consideration for the ratifying promise would be past consideration. R explains A.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u09-071",
@@ -1419,7 +1446,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Section 5 fixes the last moment of revocation by reference to when acceptance is complete as against the proposer, which is exactly what R states."
+    "explanation": "Section 5 fixes the last moment of revocation by reference to when acceptance is complete as against the proposer, which is exactly what R states.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u09-075",
@@ -1591,7 +1621,10 @@
     ],
     "answer": "b",
     "code": "A-3, B-2, C-4, D-1",
-    "explanation": "Section 10 states the essentials of a contract, Section 23 lawful consideration and object, Section 25 the rule on agreements without consideration and its exceptions, and Section 56 impossibility."
+    "explanation": "Section 10 states the essentials of a contract, Section 23 lawful consideration and object, Section 25 the rule on agreements without consideration and its exceptions, and Section 56 impossibility.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u09-083",
@@ -1678,7 +1711,10 @@
     ],
     "answer": "a",
     "code": "A-1, B-2, C-3, D-4",
-    "explanation": "Section 2(d) consideration, 2(e) agreement, 2(g) void agreement, 2(h) contract."
+    "explanation": "Section 2(d) consideration, 2(e) agreement, 2(g) void agreement, 2(h) contract.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u09-086",
@@ -1701,7 +1737,10 @@
     ],
     "answer": "b",
     "code": "2-1-4-3",
-    "explanation": "A proposal is made, accepted to form an agreement, which becomes a contract when enforceable by law, and is finally discharged on performance."
+    "explanation": "A proposal is made, accepted to form an agreement, which becomes a contract when enforceable by law, and is finally discharged on performance.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u09-087",
@@ -1762,7 +1801,10 @@
       "Nothing, until the promisor himself has been sued by the third party"
     ],
     "answer": "b",
-    "explanation": "Section 125 gives the indemnity-holder damages, costs (if he acted prudently or on the promisor's orders) and compromise sums, which is wider than the other options."
+    "explanation": "Section 125 gives the indemnity-holder damages, costs (if he acted prudently or on the promisor's orders) and compromise sums, which is wider than the other options.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u09-090",
@@ -2340,7 +2382,10 @@
       "Claim damages, but not to reject the goods and treat the contract as repudiated"
     ],
     "answer": "d",
-    "explanation": "A warranty is collateral to the main purpose of the contract; its breach gives a right to damages only, unlike breach of a condition."
+    "explanation": "A warranty is collateral to the main purpose of the contract; its breach gives a right to damages only, unlike breach of a condition.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u09-120",
@@ -2447,7 +2492,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "Both statements are true (Section 50 and the nature of the right), but R only describes what the right is; it does not explain why insolvency is the condition."
+    "explanation": "Both statements are true (Section 50 and the nature of the right), but R only describes what the right is; it does not explain why insolvency is the condition.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u09-127",
@@ -2595,7 +2643,10 @@
       "1, 2 and 3"
     ],
     "answer": "b",
-    "explanation": "Statements 2 and 3 reflect Sections 20 and 24. Statement 1 is wrong because Section 18 says no property passes in unascertained goods until they are ascertained."
+    "explanation": "Statements 2 and 3 reflect Sections 20 and 24. Statement 1 is wrong because Section 18 says no property passes in unascertained goods until they are ascertained.",
+    "pyq": [
+      "June 2024"
+    ]
   },
   {
     "id": "u09-135",
@@ -2716,7 +2767,10 @@
     ],
     "answer": "c",
     "code": "A-2, B-4, C-1, D-3",
-    "explanation": "Actual delivery is physical; constructive delivery is by attornment; symbolic delivery is by a key or document; part delivery in progress of the whole counts as delivery of the whole."
+    "explanation": "Actual delivery is physical; constructive delivery is by attornment; symbolic delivery is by a key or document; part delivery in progress of the whole counts as delivery of the whole.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u09-140",
@@ -2774,7 +2828,10 @@
     ],
     "answer": "a",
     "code": "A-2, B-1, C-4, D-3",
-    "explanation": "Lien is retention of possession; resale is a right against the goods; stoppage in transit requires the buyer's insolvency; a suit for the price is a personal remedy against the buyer."
+    "explanation": "Lien is retention of possession; resale is a right against the goods; stoppage in transit requires the buyer's insolvency; a suit for the price is a personal remedy against the buyer.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u09-142",
@@ -3111,7 +3168,10 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "The Act allows a minor's dealings to bind every other party but expressly excludes the minor's own liability. R contradicts this and is false."
+    "explanation": "The Act allows a minor's dealings to bind every other party but expressly excludes the minor's own liability. R contradicts this and is false.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u09-161",
@@ -3150,7 +3210,10 @@
       "1, 2, 3 and 4"
     ],
     "answer": "c",
-    "explanation": "Statement 4 is wrong: a holder in due course can obtain a better title than the transferor had. The other three state the nature of a negotiable instrument."
+    "explanation": "Statement 4 is wrong: a holder in due course can obtain a better title than the transferor had. The other three state the nature of a negotiable instrument.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u09-163",
@@ -3238,7 +3301,10 @@
       "1, 2, 3 and 4"
     ],
     "answer": "a",
-    "explanation": "Statement 2 is wrong: a holder who took without consideration, after maturity, or with notice of a defect is not a holder in due course."
+    "explanation": "Statement 2 is wrong: a holder who took without consideration, after maturity, or with notice of a defect is not a holder in due course.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u09-167",
@@ -4446,7 +4512,10 @@
       "1, 2 and 3 only"
     ],
     "answer": "c",
-    "explanation": "Statements 1, 3 and 4 are correct. An individual of unsound mind, an undischarged insolvent, or one whose application for adjudication as insolvent is pending, is not eligible, so statement 2 is wrong."
+    "explanation": "Statements 1, 3 and 4 are correct. An individual of unsound mind, an undischarged insolvent, or one whose application for adjudication as insolvent is pending, is not eligible, so statement 2 is wrong.",
+    "pyq": [
+      "June 2024"
+    ]
   },
   {
     "id": "u09-228",
@@ -4504,7 +4573,10 @@
     ],
     "answer": "d",
     "code": "A-3, B-4, C-1, D-2",
-    "explanation": "The First Schedule gives the default rights and duties of partners; the Second, Third and Fourth Schedules deal with conversion of a firm, a private company and an unlisted public company respectively."
+    "explanation": "The First Schedule gives the default rights and duties of partners; the Second, Third and Fourth Schedules deal with conversion of a firm, a private company and an unlisted public company respectively.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u09-230",
@@ -4713,7 +4785,10 @@
       "Ensuring freedom of trade carried on by other participants in markets in India"
     ],
     "answer": "c",
-    "explanation": "Section 18 directs the CCI to eliminate anti-competitive practices, promote and sustain competition, protect consumers' interests and ensure freedom of trade. Price control is not a function of the Commission."
+    "explanation": "Section 18 directs the CCI to eliminate anti-competitive practices, promote and sustain competition, protect consumers' interests and ensure freedom of trade. Price control is not a function of the Commission.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u09-241",
@@ -5609,7 +5684,10 @@
     ],
     "answer": "c",
     "code": "A-4, B-2, C-3, D-1",
-    "explanation": "Section 43 deals with penalty and compensation for damage to computer systems, Section 66C with identity theft, Section 67 with obscene electronic content and Section 79 with the intermediary safe harbour."
+    "explanation": "Section 43 deals with penalty and compensation for damage to computer systems, Section 66C with identity theft, Section 67 with obscene electronic content and Section 79 with the intermediary safe harbour.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u09-287",
@@ -6369,7 +6447,10 @@
       "Only balances held by the Reserve Bank of India"
     ],
     "answer": "b",
-    "explanation": "The Act defines foreign exchange widely to cover foreign currency and deposits, credits and balances payable in it, and drafts, travellers' cheques, letters of credit and bills payable in foreign currency."
+    "explanation": "The Act defines foreign exchange widely to cover foreign currency and deposits, credits and balances payable in it, and drafts, travellers' cheques, letters of credit and bills payable in foreign currency.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u09-325",
@@ -6903,5 +6984,431 @@
     "answer": "d",
     "code": "3-4-2-1",
     "explanation": "The exchange rate was unified in 1993, Article VIII was accepted in 1994, the First Tarapore Committee reported in 1997, and FEMA came into force in 2000."
+  },
+  {
+    "id": "u09-351",
+    "unit": 9,
+    "topic": "u09-t04",
+    "type": "matching",
+    "stem": "Match List I (instrument under the Negotiable Instruments Act, 1881) with List II (description):",
+    "listI": [
+      "Inchoate instrument",
+      "Ambiguous instrument",
+      "Escrow",
+      "Fictitious bill"
+    ],
+    "listII": [
+      "An instrument handed over on a condition or for a special purpose only, such as collateral security or safe custody",
+      "A bill in which the drawer or the payee, or both, are non-existent persons",
+      "A stamped paper signed and delivered blank or incomplete, giving the holder authority to complete it",
+      "An instrument so worded that the holder may treat it either as a promissory note or as a bill of exchange"
+    ],
+    "prompt": "Choose the correct code:",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "answer": "b",
+    "code": "A-3, B-4, C-1, D-2",
+    "explanation": "An inchoate stamped instrument (Section 20) is signed blank or incomplete and may be completed by the holder; an ambiguous instrument (Section 17) may be treated as a note or a bill at the holder's election; an escrow is delivered conditionally or for a special purpose; and a fictitious bill names a drawer or payee who does not exist.",
+    "pyq": [
+      "June 2024"
+    ]
+  },
+  {
+    "id": "u09-352",
+    "unit": 9,
+    "topic": "u09-t07",
+    "type": "mcq",
+    "stem": "Under Section 27(b) of the Competition Act, 2002, as amended by the Competition (Amendment) Act, 2023, the maximum penalty the CCI may impose on an enterprise for an anti-competitive agreement or abuse of dominant position is:",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "5 per cent of the average turnover or income for the last three preceding financial years",
+      "15 per cent of the average turnover or income for the last five preceding financial years",
+      "10 per cent of the average turnover or income for the last three preceding financial years",
+      "10 per cent of the turnover or income of the latest financial year only"
+    ],
+    "answer": "c",
+    "explanation": "Section 27(b) caps the penalty at 10 per cent of the average turnover or income of the three preceding financial years; the 2023 amendment added an Explanation that turnover means global turnover from all products and services. For cartels the CCI may instead levy up to three times the profit, or 10 per cent of turnover, for each year of continuance, whichever is higher.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u09-353",
+    "unit": 9,
+    "topic": "u09-t08",
+    "type": "statements",
+    "stem": "Consider the following statements about the classification of trade marks according to their distinctiveness:",
+    "items": [
+      "A generic term, being the common name of the product itself, cannot serve as a trade mark for that product.",
+      "A descriptive mark, which directly describes a quality or characteristic of the goods, is ordinarily registrable only if it has acquired distinctiveness through use.",
+      "An invented (coined) word with no prior meaning is regarded as the weakest kind of mark and is rarely registered."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": "a",
+    "explanation": "Marks range from generic (never protectable) and descriptive (protectable only on acquired distinctiveness) to invented or fanciful words, which are the strongest and most readily registered, so statement 3 is wrong.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u09-354",
+    "unit": 9,
+    "topic": "u09-t05",
+    "type": "statements",
+    "stem": "A limited company having share capital, authorised by its articles, passes an ordinary resolution to alter its memorandum under Section 61 of the Companies Act, 2013. Consider the following:",
+    "items": [
+      "Increasing its authorised share capital by creating new shares",
+      "Converting fully paid-up shares into stock and reconverting that stock into fully paid-up shares",
+      "Cancelling shares that have not been taken or agreed to be taken by any person",
+      "Cancelling shares that have already been allotted and paid up, so as to reduce its paid-up capital"
+    ],
+    "prompt": "Which of the above can be done under Section 61?",
+    "options": [
+      "1 and 4 only",
+      "2, 3 and 4 only",
+      "1, 2, 3 and 4",
+      "1, 2 and 3 only"
+    ],
+    "answer": "d",
+    "explanation": "Section 61 allows increase, consolidation and sub-division, conversion into stock and reconversion, and cancellation of unissued shares; cancelling unissued shares is expressly not a reduction of capital. Reducing issued and paid-up capital needs a special resolution and Tribunal confirmation under Section 66.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u09-355",
+    "unit": 9,
+    "topic": "u09-t07",
+    "type": "statements",
+    "stem": "Consider the following statements about changes made to the Competition Act, 2002 by the Competition (Amendment) Act, 2023:",
+    "items": [
+      "A transaction whose value exceeds ₹2,000 crore must be notified to the CCI where the target has substantial business operations in India, even if the asset and turnover thresholds are not met.",
+      "The overall time limit for the CCI to decide on a combination was cut from 210 days to 150 days.",
+      "An enterprise not engaged in the same or similar trade may be presumed to be part of a cartel if it participates, or intends to participate, in furthering the agreement.",
+      "The new settlement and commitment procedures are available to members of cartels."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1 and 2 only",
+      "1, 2 and 3 only",
+      "2, 3 and 4 only",
+      "1, 2, 3 and 4"
+    ],
+    "answer": "b",
+    "explanation": "The 2023 amendment added the deal-value threshold, shortened the overall review period to 150 days and brought hub-and-spoke participants within the cartel presumption in Section 3(3). Settlement and commitment (Sections 48A and 48B) apply to vertical agreements and abuse of dominance, not to cartels.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u09-356",
+    "unit": 9,
+    "topic": "u09-t11",
+    "type": "statements",
+    "stem": "When a CPIO or SPIO rejects a request for information, Section 7(8) of the Right to Information Act, 2005 requires the officer to communicate to the applicant:",
+    "items": [
+      "The reasons for the rejection",
+      "The period within which an appeal against the rejection may be preferred",
+      "The particulars of the appellate authority",
+      "A statement of the powers and functions of the Information Commission"
+    ],
+    "prompt": "Which of the above are required?",
+    "options": [
+      "1 and 3 only",
+      "2 and 4 only",
+      "1, 2 and 3 only",
+      "1, 2, 3 and 4"
+    ],
+    "answer": "c",
+    "explanation": "Section 7(8) requires the reasons for rejection, the period for appeal and the particulars of the appellate authority to be conveyed; a description of the Commission's powers is not part of the rejection order.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u09-357",
+    "unit": 9,
+    "topic": "u09-t11",
+    "type": "statements",
+    "stem": "Consider the following kinds of information held by a public authority:",
+    "items": [
+      "Information whose disclosure would cause a breach of privilege of Parliament or a State Legislature",
+      "Information received in confidence from a foreign government",
+      "The monthly remuneration received by each officer and employee of the public authority",
+      "Personal information relating to an individual"
+    ],
+    "prompt": "Which of the above are exempt from disclosure under Section 8(1) of the Right to Information Act, 2005?",
+    "options": [
+      "1, 2 and 4 only",
+      "1, 3 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3 and 4"
+    ],
+    "answer": "a",
+    "explanation": "Breach of legislative privilege, information received in confidence from a foreign government and personal information are exempt under clauses (c), (f) and (j) of Section 8(1) (clause (j) was widened by the Digital Personal Data Protection Act, 2023). Employees' monthly remuneration must instead be published suo motu under Section 4(1)(b).",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u09-358",
+    "unit": 9,
+    "topic": "u09-t08",
+    "type": "statements",
+    "stem": "Consider the following assets of a business enterprise:",
+    "items": [
+      "Its business processes",
+      "Its product designs",
+      "Relationships it has built with customers and suppliers",
+      "Its internet domain names",
+      "Copyrights it owns"
+    ],
+    "prompt": "Which of the above form part of its intellectual capital?",
+    "options": [
+      "1, 2 and 5 only",
+      "2, 4 and 5 only",
+      "1, 3 and 4 only",
+      "1, 2, 3, 4 and 5"
+    ],
+    "answer": "d",
+    "explanation": "Intellectual capital covers human capital, structural capital (processes, designs, domain names, copyrights and other intellectual property) and relational capital (customer and supplier relationships), so all five are included.",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u09-359",
+    "unit": 9,
+    "topic": "u09-t08",
+    "type": "sequencing",
+    "stem": "Arrange the following stages of the intellectual capital management process flow in the correct order:",
+    "items": [
+      "Store",
+      "Identify",
+      "Replicate",
+      "Capture",
+      "Index"
+    ],
+    "prompt": "Choose the correct sequence:",
+    "options": [
+      "4-2-5-1-3",
+      "2-4-5-1-3",
+      "2-5-4-1-3",
+      "2-4-1-5-3"
+    ],
+    "answer": "b",
+    "code": "2-4-5-1-3",
+    "explanation": "Knowledge assets are first identified, then captured, indexed so they can be found, stored, and finally replicated or reused across the enterprise.",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u09-360",
+    "unit": 9,
+    "topic": "u09-t11",
+    "type": "mcq",
+    "stem": "Under Section 5(2) of the Right to Information Act, 2005, the main duty of a Central or State Assistant Public Information Officer is to:",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Decide applications for information within 30 days",
+      "Hear first appeals against decisions of the CPIO or SPIO",
+      "Receive applications for information or appeals and forward them at once to the CPIO/SPIO or the appellate authority concerned",
+      "Fix the fee payable for the supply of information"
+    ],
+    "answer": "c",
+    "explanation": "The APIO is a receiving and forwarding officer; where an application is routed through an APIO, five days are added to the period for reply. Decisions on requests rest with the CPIO/SPIO and first appeals go to the officer senior to the CPIO.",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u09-361",
+    "unit": 9,
+    "topic": "u09-t08",
+    "type": "mcq",
+    "stem": "Under Section 63 of the Copyright Act, 1957, a person convicted for the first time of knowingly infringing copyright can be punished with imprisonment of up to ____ and a fine of up to ____.",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "One year; ₹50,000",
+      "Three years; ₹50,000",
+      "Three years; ₹2,00,000",
+      "Two years; ₹3,00,000"
+    ],
+    "answer": "c",
+    "explanation": "Section 63 prescribes imprisonment of not less than six months extending to three years and a fine of not less than ₹50,000 extending to ₹2 lakh; ₹50,000 is the minimum fine, not the maximum.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u09-362",
+    "unit": 9,
+    "topic": "u09-t07",
+    "type": "mcq",
+    "stem": "Under Section 44 of the Competition Act, 2002, as amended by the Competition (Amendment) Act, 2023, a party to a combination that makes a false statement, or knowingly omits a material particular, in its notice to the CCI is liable to a penalty of:",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Not less than ₹50 lakh, which may extend to ₹5 crore",
+      "Not less than ₹20 lakh, which may extend to ₹50 lakh",
+      "Not less than ₹50 lakh, which may extend to ₹1 crore, a ceiling left unchanged in 2023",
+      "Up to 10 per cent of the average turnover of the parties for the three preceding years"
+    ],
+    "answer": "a",
+    "explanation": "Section 44 originally provided a penalty of ₹50 lakh to ₹1 crore; the Competition (Amendment) Act, 2023 raised the ceiling to ₹5 crore while keeping the ₹50 lakh minimum.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u09-363",
+    "unit": 9,
+    "topic": "u09-t08",
+    "type": "mcq",
+    "stem": "Intellectual property rights are granted chiefly to protect the use of information and ideas that have:",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Commercial value",
+      "Religious or moral value",
+      "Purely social value",
+      "Historical value only"
+    ],
+    "answer": "a",
+    "explanation": "IPRs give creators exclusive rights, for a limited period, over creations of the mind, so that information and ideas with commercial value cannot be freely exploited by others.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u09-364",
+    "unit": 9,
+    "topic": "u09-t11",
+    "type": "statements",
+    "stem": "Consider the following statements about the Right to Information Act, 2005 and the RTI Rules, 2012 that apply to central public authorities:",
+    "items": [
+      "A citizen can seek information directly from any private company under the Act in the same way as from a government department.",
+      "Information must ordinarily be supplied within 30 days of the request, and within 48 hours where it concerns the life or liberty of a person.",
+      "The application fee for a request to a central public authority is ₹10.",
+      "Photocopies of documents are charged at ₹10 per A4 page."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2 and 3 only",
+      "2, 3 and 4 only"
+    ],
+    "answer": "b",
+    "explanation": "The Act binds public authorities; information about a private body is reachable only where a public authority can access it under some other law. Under the 2012 Rules the application fee is ₹10 but photocopies cost ₹2 per A4 page.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u09-365",
+    "unit": 9,
+    "topic": "u09-t11",
+    "type": "mcq",
+    "stem": "Section 2(f) of the Right to Information Act, 2005 lists many forms of material that count as 'information'. Which of the following is NOT named in that list?",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Logbooks",
+      "Circulars",
+      "Data material held in any electronic form",
+      "File notings"
+    ],
+    "answer": "d",
+    "explanation": "Section 2(f) names records, documents, memos, e-mails, opinions, advices, circulars, orders, logbooks, contracts, reports, samples and electronic data, but not file notings. The Central Information Commission has nevertheless held file notings to be part of the record and disclosable.",
+    "pyq": [
+      "October 2020",
+      "June 2019"
+    ]
+  },
+  {
+    "id": "u09-366",
+    "unit": 9,
+    "topic": "u09-t05",
+    "type": "mcq",
+    "stem": "The promoters of a proposed company purport to allot its shares a few days before the application for incorporation is filed with the Registrar of Companies. The allotment is:",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Valid, because the company can ratify it after incorporation",
+      "Void, because a company cannot act before it comes into existence",
+      "Voidable at the option of the allottees",
+      "Valid, provided the shares are fully paid at the time of allotment"
+    ],
+    "answer": "b",
+    "explanation": "Before incorporation the company has no legal existence, so nothing can be done in its name and the act cannot later be ratified. Under Section 9 of the Companies Act, 2013 the company becomes a body corporate from the date of incorporation mentioned in its certificate.",
+    "pyq": [
+      "December 2025"
+    ]
+  },
+  {
+    "id": "u09-367",
+    "unit": 9,
+    "topic": "u09-t05",
+    "type": "ar",
+    "stem": "Assertion (A): A promoter who signs a contract on behalf of a company that has not yet been incorporated is personally liable on that contract.",
+    "reason": "Reason (R): A company cannot ratify a contract made before it came into existence, because ratification requires a principal who existed when the contract was made.",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "a",
+    "explanation": "As held in Kelner v. Baxter, the non-existent company cannot ratify, so the promoter is personally bound; R explains A. The company can be bound only by a fresh contract after incorporation, or by adopting it where the Specific Relief Act, 1963 (Sections 15(h) and 19(e)) allows.",
+    "pyq": [
+      "December 2025"
+    ]
+  },
+  {
+    "id": "u09-368",
+    "unit": 9,
+    "topic": "u09-t05",
+    "type": "mcq",
+    "stem": "A promoter, describing himself as agent of a company yet to be formed, agrees on its behalf to buy machinery from a supplier. The company is incorporated two weeks later. The agreement is best described as a:",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Provisional contract",
+      "Contingent contract",
+      "Pre-incorporation contract",
+      "Quasi-contract"
+    ],
+    "answer": "c",
+    "explanation": "A contract made by promoters on behalf of a company before its incorporation is a pre-incorporation (also called preliminary) contract. A provisional contract is one made after incorporation but before the company is entitled to commence business.",
+    "pyq": [
+      "December 2025"
+    ]
+  },
+  {
+    "id": "u09-369",
+    "unit": 9,
+    "topic": "u09-t05",
+    "type": "mcq",
+    "stem": "In company law, a contract made by a public company after it has been incorporated but before it is entitled to commence business is known as a:",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Pre-incorporation contract",
+      "Void contract",
+      "Novated contract",
+      "Provisional contract"
+    ],
+    "answer": "d",
+    "explanation": "Such a contract is provisional: it binds the company only once it becomes entitled to commence business (Section 149(4) of the Companies Act, 1956). Under the 2013 Act, Section 10A now requires a declaration of commencement of business before a company with share capital starts business or borrows.",
+    "pyq": [
+      "December 2025"
+    ]
   }
 ]

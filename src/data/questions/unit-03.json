@@ -51,7 +51,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "Both are true, but non-intersection follows from the assumptions of transitivity and non-satiation, not from convexity."
+    "explanation": "Both are true, but non-intersection follows from the assumptions of transitivity and non-satiation, not from convexity.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-004",
@@ -279,7 +282,11 @@
     ],
     "answer": "a",
     "code": "A-2, B-1, C-4, D-3",
-    "explanation": "Baumol proposed sales maximisation, Marris growth maximisation, Williamson the managerial discretion (utility) model and Cyert and March the behavioural theory."
+    "explanation": "Baumol proposed sales maximisation, Marris growth maximisation, Williamson the managerial discretion (utility) model and Cyert and March the behavioural theory.",
+    "pyq": [
+      "June 2019",
+      "December 2019"
+    ]
   },
   {
     "id": "u03-015",
@@ -713,7 +720,10 @@
     ],
     "answer": "c",
     "code": "3-4-1-2",
-    "explanation": "A monopoly has one seller, a duopoly two, an oligopoly a few, and perfect competition a very large number."
+    "explanation": "A monopoly has one seller, a duopoly two, an oligopoly a few, and perfect competition a very large number.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-035",
@@ -735,7 +745,10 @@
       "1, 2, 3 and 4"
     ],
     "answer": "b",
-    "explanation": "Statements 1, 3 and 4 are correct. The ordinal approach only needs the consumer to rank combinations, not measure utility in utils."
+    "explanation": "Statements 1, 3 and 4 are correct. The ordinal approach only needs the consumer to rank combinations, not measure utility in utils.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-036",
@@ -1010,7 +1023,10 @@
       "First constant and then diminishing"
     ],
     "answer": "a",
-    "explanation": "For a Cobb–Douglas function, returns to scale depend on the sum of the exponents: 0.6 + 0.5 = 1.1 > 1, so returns to scale are increasing."
+    "explanation": "For a Cobb–Douglas function, returns to scale depend on the sum of the exponents: 0.6 + 0.5 = 1.1 > 1, so returns to scale are increasing.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-051",
@@ -1541,7 +1557,10 @@
       "1 and 3 only"
     ],
     "answer": "b",
-    "explanation": "All three are correct: Marris's firm maximises balanced growth subject to a security (valuation-ratio) constraint, and Baumol's firm maximises sales subject to a minimum-profit constraint."
+    "explanation": "All three are correct: Marris's firm maximises balanced growth subject to a security (valuation-ratio) constraint, and Baumol's firm maximises sales subject to a minimum-profit constraint.",
+    "pyq": [
+      "December 2019"
+    ]
   },
   {
     "id": "u03-081",
@@ -1612,7 +1631,10 @@
     ],
     "answer": "a",
     "code": "A-3, B-2, C-1, D-4",
-    "explanation": "Hawley: profit rewards risk-bearing. Schumpeter: profit arises from innovation. Clark: profit arises from dynamic changes. Walker: profit is the rent of superior entrepreneurial ability."
+    "explanation": "Hawley: profit rewards risk-bearing. Schumpeter: profit arises from innovation. Clark: profit arises from dynamic changes. Walker: profit is the rent of superior entrepreneurial ability.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-084",
@@ -1670,7 +1692,10 @@
     ],
     "answer": "c",
     "code": "A-2, B-3, C-1, D-4",
-    "explanation": "Wealth maximisation means maximising the present value of future cash flows; satisficing is aiming at acceptable profit; Baumol's sales maximisation is subject to a profit floor; Marris's model seeks balanced growth."
+    "explanation": "Wealth maximisation means maximising the present value of future cash flows; satisficing is aiming at acceptable profit; Baumol's sales maximisation is subject to a profit floor; Marris's model seeks balanced growth.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u03-086",
@@ -2457,7 +2482,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Because more of both goods is preferred, the consumer can remain on the same curve only by giving up some of one good for more of the other, hence the negative slope. R explains A."
+    "explanation": "Because more of both goods is preferred, the consumer can remain on the same curve only by giving up some of one good for more of the other, hence the negative slope. R explains A.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-127",
@@ -2491,7 +2519,10 @@
       "A is false but R is true"
     ],
     "answer": "b",
-    "explanation": "Both are true. The ordinal approach needs only preference rankings, but the convexity of indifference curves does not explain why cardinal measurement is unnecessary."
+    "explanation": "Both are true. The ordinal approach needs only preference rankings, but the convexity of indifference curves does not explain why cardinal measurement is unnecessary.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-129",
@@ -3985,7 +4016,10 @@
       "1, 2 and 3"
     ],
     "answer": "c",
-    "explanation": "Price leadership is typically a form of tacit coordination and needs no formal agreement, so statement 3 is false."
+    "explanation": "Price leadership is typically a form of tacit coordination and needs no formal agreement, so statement 3 is false.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-207",
@@ -4143,7 +4177,10 @@
     ],
     "answer": "c",
     "code": "A-3, B-1, C-4, D-2",
-    "explanation": "Barometric leaders reflect market conditions, dominant firms set price for the rest, cartels are formal agreements and tacit collusion involves no explicit agreement."
+    "explanation": "Barometric leaders reflect market conditions, dominant firms set price for the rest, cartels are formal agreements and tacit collusion involves no explicit agreement.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-213",
@@ -4957,7 +4994,10 @@
     ],
     "answer": "d",
     "code": "3-1-2-4",
-    "explanation": "Returns to scale in a Cobb–Douglas function depend on the sum of the exponents: 0.5, 0.7, 1.0 and 1.2 for items 3, 1, 2 and 4 respectively. Hence the order is 3-1-2-4."
+    "explanation": "Returns to scale in a Cobb–Douglas function depend on the sum of the exponents: 0.5, 0.7, 1.0 and 1.2 for items 3, 1, 2 and 4 respectively. Hence the order is 3-1-2-4.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-251",
@@ -5129,7 +5169,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Both are true. Patent protection and the absence of substitutes let the firm charge a high initial price, and early adopters who accept it make skimming profitable, so R explains A."
+    "explanation": "Both are true. Patent protection and the absence of substitutes let the firm charge a high initial price, and early adopters who accept it make skimming profitable, so R explains A.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u03-262",
@@ -5302,7 +5345,11 @@
       "2 and 3 only"
     ],
     "answer": "d",
-    "explanation": "Statements 2 and 3 are correct. Skimming needs a distinctive product with few substitutes, and penetration pricing starts low to win share, so statements 1 and 4 are wrong."
+    "explanation": "Statements 2 and 3 are correct. Skimming needs a distinctive product with few substitutes, and penetration pricing starts low to win share, so statements 1 and 4 are wrong.",
+    "pyq": [
+      "October 2020",
+      "December 2025"
+    ]
   },
   {
     "id": "u03-271",
@@ -5376,7 +5423,10 @@
     ],
     "answer": "a",
     "code": "A-4, B-3, C-2, D-1",
-    "explanation": "Skimming starts high and falls over time, penetration starts low for share, prestige pricing signals quality with a high price, and odd pricing uses figures such as ₹999."
+    "explanation": "Skimming starts high and falls over time, penetration starts low for share, prestige pricing signals quality with a high price, and odd pricing uses figures such as ₹999.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u03-274",
@@ -5463,7 +5513,10 @@
     ],
     "answer": "c",
     "code": "A-4, B-3, C-1, D-2",
-    "explanation": "Captive-product pricing (for example a cheap razor and dear blades) earns on the accessories, bundling discounts a package, a two-part tariff combines a fixed and a usage charge, and price lining uses a few price points."
+    "explanation": "Captive-product pricing (for example a cheap razor and dear blades) earns on the accessories, bundling discounts a package, a two-part tariff combines a fixed and a usage charge, and price lining uses a few price points.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u03-277",
@@ -5557,5 +5610,50 @@
     "answer": "c",
     "code": "2-3-1-4",
     "explanation": "The prices are ₹75 (60 × 1.25), ₹40, ₹60 and ₹90 (60 × 1.5) respectively. In increasing order: ₹40, ₹60, ₹75, ₹90, i.e. 2-3-1-4."
+  },
+  {
+    "id": "u03-281",
+    "unit": 3,
+    "topic": "u03-t03",
+    "type": "statements",
+    "stem": "Which of the following characteristics form the core of consumer rationality in economic theory?",
+    "items": [
+      "Non-satiation: the consumer prefers more of a good to less",
+      "Self-interest: the consumer acts to maximise his or her own satisfaction",
+      "Clear and consistent preferences among the alternatives available",
+      "Identical expectations about future prices held by all consumers",
+      "Full information about the goods and prices available"
+    ],
+    "prompt": "Choose the correct option:",
+    "options": [
+      "1, 2, 3 and 5 only",
+      "1, 2 and 4 only",
+      "2, 3, 4 and 5 only",
+      "1, 3 and 4 only"
+    ],
+    "answer": "a",
+    "explanation": "The rational consumer is assumed to be non-satiated, self-interested, to have clear (complete and transitive) preferences and to possess full information. Homogeneous expectations is an assumption of capital-market models such as CAPM, not of consumer rationality.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u03-282",
+    "unit": 3,
+    "topic": "u03-t02",
+    "type": "mcq",
+    "numerical": true,
+    "stem": "The market demand and supply functions for a commodity are Qd = 12,000 − 2P and Qs = 3,000 + 4P. The equilibrium price is:",
+    "options": [
+      "₹1,250",
+      "₹2,250",
+      "₹1,800",
+      "₹1,500"
+    ],
+    "answer": "d",
+    "explanation": "At equilibrium Qd = Qs: 12,000 − 2P = 3,000 + 4P, so 6P = 9,000 and P = ₹1,500. The equilibrium quantity is 12,000 − 3,000 = 9,000 units.",
+    "pyq": [
+      "December 2025"
+    ]
   }
 ]

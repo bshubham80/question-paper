@@ -40,7 +40,10 @@
       "1, 2 and 4 only"
     ],
     "answer": "d",
-    "explanation": "Statements 1, 2 and 4 are correct. Statement 3 describes market development; product development means new products for existing markets."
+    "explanation": "Statements 1, 2 and 4 are correct. Statement 3 describes market development; product development means new products for existing markets.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u08-003",
@@ -254,7 +257,10 @@
     ],
     "answer": "b",
     "code": "A-3, B-1, C-4, D-2",
-    "explanation": "Ownership links a corporate VMS, contracts link a contractual VMS, a dominant member's power coordinates an administered VMS, and a horizontal system joins firms at the same channel level."
+    "explanation": "Ownership links a corporate VMS, contracts link a contractual VMS, a dominant member's power coordinates an administered VMS, and a horizontal system joins firms at the same channel level.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u08-014",
@@ -275,7 +281,10 @@
       "2 and 3 only"
     ],
     "answer": "c",
-    "explanation": "Statements 1 and 2 are correct. In product-bundle pricing several products are combined and offered at a reduced combined price."
+    "explanation": "Statements 1 and 2 are correct. In product-bundle pricing several products are combined and offered at a reduced combined price.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u08-015",
@@ -330,7 +339,10 @@
       "A is false but R is true"
     ],
     "answer": "d",
-    "explanation": "A is false: the societal marketing concept goes beyond the marketing concept by adding society's long-term well-being to customer satisfaction and profit. R correctly describes it."
+    "explanation": "A is false: the societal marketing concept goes beyond the marketing concept by adding society's long-term well-being to customer satisfaction and profit. R correctly describes it.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u08-018",
@@ -376,7 +388,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Levitt's marketing myopia describes a product-oriented rather than need-oriented view of the business; this product focus is exactly why the business definition becomes too narrow, so R explains A."
+    "explanation": "Levitt's marketing myopia describes a product-oriented rather than need-oriented view of the business; this product focus is exactly why the business definition becomes too narrow, so R explains A.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u08-020",
@@ -504,7 +519,10 @@
     ],
     "answer": "d",
     "code": "5-2-1-3-4",
-    "explanation": "The buyer recognises a need, searches for information, evaluates alternatives, decides to buy and then experiences satisfaction or dissonance after purchase."
+    "explanation": "The buyer recognises a need, searches for information, evaluates alternatives, decides to buy and then experiences satisfaction or dissonance after purchase.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u08-026",
@@ -551,7 +569,10 @@
       "A is false but R is true"
     ],
     "answer": "d",
-    "explanation": "A is false; R is true and in fact shows why rural markets are heterogeneous and need region-specific strategies."
+    "explanation": "A is false; R is true and in fact shows why rural markets are heterogeneous and need region-specific strategies.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u08-029",
@@ -637,7 +658,10 @@
       "Cash cow"
     ],
     "answer": "a",
-    "explanation": "Question marks (problem children) operate in high-growth markets but hold low relative share; stars have high share in high-growth markets, cash cows high share in low-growth markets and dogs low share in low-growth markets."
+    "explanation": "Question marks (problem children) operate in high-growth markets but hold low relative share; stars have high share in high-growth markets, cash cows high share in low-growth markets and dogs low share in low-growth markets.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u08-034",
@@ -875,7 +899,10 @@
     ],
     "answer": "b",
     "code": "A-3, B-1, C-2, D-4",
-    "explanation": "Cost-plus and target-return pricing are cost-based (markup and ROI respectively), perceived-value pricing is buyer-based and going-rate pricing is competitor-based."
+    "explanation": "Cost-plus and target-return pricing are cost-based (markup and ROI respectively), perceived-value pricing is buyer-based and going-rate pricing is competitor-based.",
+    "pyq": [
+      "December 2023"
+    ]
   },
   {
     "id": "u08-046",
@@ -942,7 +969,11 @@
     ],
     "answer": "d",
     "code": "A-1, B-4, C-3, D-2",
-    "explanation": "In Kotler's model, culture, subculture and social class are cultural; groups, family and roles are social; age, occupation and lifestyle are personal; and motivation, perception and learning are psychological."
+    "explanation": "In Kotler's model, culture, subculture and social class are cultural; groups, family and roles are social; age, occupation and lifestyle are personal; and motivation, perception and learning are psychological.",
+    "pyq": [
+      "December 2022",
+      "June 2024"
+    ]
   },
   {
     "id": "u08-049",
@@ -1054,7 +1085,10 @@
     ],
     "answer": "a",
     "code": "2-5-3-4-1",
-    "explanation": "The salesperson identifies prospects, learns about them before the call, presents the product, closes the sale and then follows up to ensure satisfaction and repeat business."
+    "explanation": "The salesperson identifies prospects, learns about them before the call, presents the product, closes the sale and then follows up to ensure satisfaction and repeat business.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u08-054",
@@ -1123,7 +1157,10 @@
     ],
     "answer": "a",
     "code": "4-1-3-2",
-    "explanation": "Ideas are screened first, surviving ideas become tested concepts, their sales, cost and profit prospects are analysed, and the developed product is then test-marketed."
+    "explanation": "Ideas are screened first, surviving ideas become tested concepts, their sales, cost and profit prospects are analysed, and the developed product is then test-marketed.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-057",
@@ -1147,7 +1184,10 @@
     ],
     "answer": "c",
     "code": "1-3-2-5-4",
-    "explanation": "Research starts with the problem definition, followed by the research plan, data collection, analysis and finally the presentation of findings to decision makers."
+    "explanation": "Research starts with the problem definition, followed by the research plan, data collection, analysis and finally the presentation of findings to decision makers.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u08-058",
@@ -1164,7 +1204,11 @@
       "A is false but R is true"
     ],
     "answer": "c",
-    "explanation": "A lists the standard criteria for effective segmentation. R is false: segments must be substantial, i.e. large and profitable enough to be worth serving."
+    "explanation": "A lists the standard criteria for effective segmentation. R is false: segments must be substantial, i.e. large and profitable enough to be worth serving.",
+    "pyq": [
+      "October 2020",
+      "2021"
+    ]
   },
   {
     "id": "u08-059",
@@ -1181,7 +1225,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "When demand is price-sensitive, a low price expands the market quickly and deters rivals; that is why penetration pricing suits such markets, so R explains A."
+    "explanation": "When demand is price-sensitive, a low price expands the market quickly and deters rivals; that is why penetration pricing suits such markets, so R explains A.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-060",
@@ -1532,7 +1579,10 @@
       "2 and 3 only"
     ],
     "answer": "d",
-    "explanation": "Goal incompatibility and differing perceptions are recognised sources of conflict. Some conflict can be constructive, so statement 1 is wrong."
+    "explanation": "Goal incompatibility and differing perceptions are recognised sources of conflict. Some conflict can be constructive, so statement 1 is wrong.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-080",
@@ -1669,7 +1719,10 @@
     ],
     "answer": "c",
     "code": "A-3, B-1, C-2, D-4",
-    "explanation": "Vertical conflict is between levels; horizontal conflict is among members at the same level; disintermediation removes intermediaries; the channel captain leads the channel."
+    "explanation": "Vertical conflict is between levels; horizontal conflict is among members at the same level; disintermediation removes intermediaries; the channel captain leads the channel.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-085",
@@ -1738,7 +1791,10 @@
     ],
     "answer": "c",
     "code": "3-2-4-1",
-    "explanation": "Raw materials flow to the manufacturer, then via the wholesaler to the retailer, who sells to the final consumer."
+    "explanation": "Raw materials flow to the manufacturer, then via the wholesaler to the retailer, who sells to the final consumer.",
+    "pyq": [
+      "June 2019"
+    ]
   },
   {
     "id": "u08-088",
@@ -1873,7 +1929,10 @@
       "Panel research"
     ],
     "answer": "c",
-    "explanation": "Data mining searches large data sets for patterns and relationships; a data warehouse merely stores the data."
+    "explanation": "Data mining searches large data sets for patterns and relationships; a data warehouse merely stores the data.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-096",
@@ -2028,7 +2087,10 @@
       "1, 2 and 3"
     ],
     "answer": "b",
-    "explanation": "Statements 1 and 2 are correct. Statement 3 describes a longitudinal design, not a cross-sectional one."
+    "explanation": "Statements 1 and 2 are correct. Statement 3 describes a longitudinal design, not a cross-sectional one.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-105",
@@ -2536,7 +2598,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Dissonance arises when a buyer doubts the choice made and is aware of attractive features of rejected alternatives; reassurance addresses it directly."
+    "explanation": "Dissonance arises when a buyer doubts the choice made and is aware of attractive features of rejected alternatives; reassurance addresses it directly.",
+    "pyq": [
+      "June 2023"
+    ]
   },
   {
     "id": "u08-130",
@@ -2922,7 +2987,10 @@
     ],
     "answer": "b",
     "code": "3-1-4-2",
-    "explanation": "The hierarchy rises from physiological and safety needs through social needs to esteem and, finally, self-actualisation."
+    "explanation": "The hierarchy rises from physiological and safety needs through social needs to esteem and, finally, self-actualisation.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u08-147",
@@ -3177,7 +3245,10 @@
       "1, 2 and 3"
     ],
     "answer": "b",
-    "explanation": "Rural demand is seasonal and tied to farm incomes, and haats and melas are significant channels. Literacy and media reach vary widely, so statement 3 is wrong."
+    "explanation": "Rural demand is seasonal and tied to farm incomes, and haats and melas are significant channels. Literacy and media reach vary widely, so statement 3 is wrong.",
+    "pyq": [
+      "2021"
+    ]
   },
   {
     "id": "u08-163",
@@ -3649,7 +3720,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Large launch expenditure spread over low initial sales usually produces negative or minimal profit, so R directly explains A."
+    "explanation": "Large launch expenditure spread over low initial sales usually produces negative or minimal profit, so R directly explains A.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u08-186",
@@ -3799,7 +3873,10 @@
       "3 and 4 only"
     ],
     "answer": "c",
-    "explanation": "Statements 1 and 3 are correct. In Kotler's sequence marketing strategy development comes before business analysis, and test marketing is optional, as when a firm's risk or cost of failure is low."
+    "explanation": "Statements 1 and 3 are correct. In Kotler's sequence marketing strategy development comes before business analysis, and test marketing is optional, as when a firm's risk or cost of failure is low.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-194",
@@ -4469,7 +4546,10 @@
     ],
     "answer": "a",
     "code": "A-2, B-1, C-3, D-4",
-    "explanation": "Skimming starts high and falls over time, penetration starts low to build share, odd pricing uses prices such as ₹999, and prestige pricing uses a high price to signal status."
+    "explanation": "Skimming starts high and falls over time, penetration starts low to build share, odd pricing uses prices such as ₹999, and prestige pricing uses a high price to signal status.",
+    "pyq": [
+      "October 2020"
+    ]
   },
   {
     "id": "u08-227",
@@ -4527,7 +4607,10 @@
     ],
     "answer": "c",
     "code": "A-3, B-4, C-1, D-2",
-    "explanation": "Cost-plus adds a percentage to cost, perceived-value pricing starts from the buyer's estimate of worth, sealed-bid pricing is based on expected rival bids, and going-rate pricing follows competitors."
+    "explanation": "Cost-plus adds a percentage to cost, perceived-value pricing starts from the buyer's estimate of worth, sealed-bid pricing is based on expected rival bids, and going-rate pricing follows competitors.",
+    "pyq": [
+      "December 2023"
+    ]
   },
   {
     "id": "u08-229",
@@ -5026,7 +5109,10 @@
     ],
     "answer": "c",
     "code": "A-3, B-4, C-2, D-1",
-    "explanation": "BCG uses growth rate and relative share, GE–McKinsey uses industry attractiveness and business strength, Ansoff uses product and market newness, and SWOT sets internal factors against external ones."
+    "explanation": "BCG uses growth rate and relative share, GE–McKinsey uses industry attractiveness and business strength, Ansoff uses product and market newness, and SWOT sets internal factors against external ones.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u08-255",
@@ -5055,7 +5141,11 @@
     ],
     "answer": "d",
     "code": "A-4, B-3, C-1, D-2",
-    "explanation": "Product covers variety, quality, design and branding; price covers list price, discounts and credit terms; place covers channels, locations and logistics; promotion covers the communication tools."
+    "explanation": "Product covers variety, quality, design and branding; price covers list price, discounts and credit terms; place covers channels, locations and logistics; promotion covers the communication tools.",
+    "pyq": [
+      "2021",
+      "December 2025"
+    ]
   },
   {
     "id": "u08-256",
@@ -5084,7 +5174,12 @@
     ],
     "answer": "a",
     "code": "A-2, B-4, C-1, D-3",
-    "explanation": "Relationship marketing builds ties with key parties, integrated marketing coordinates activities, internal marketing aligns employees, and performance marketing examines returns and wider social effects."
+    "explanation": "Relationship marketing builds ties with key parties, integrated marketing coordinates activities, internal marketing aligns employees, and performance marketing examines returns and wider social effects.",
+    "pyq": [
+      "June 2019",
+      "2021",
+      "December 2022"
+    ]
   },
   {
     "id": "u08-257",
@@ -5130,7 +5225,10 @@
     ],
     "answer": "c",
     "code": "2-4-1-3",
-    "explanation": "A new business starts as a question mark in a high-growth market, becomes a star if it wins share, turns into a cash cow when market growth slows, and finally a dog when it loses relevance in a low-growth market."
+    "explanation": "A new business starts as a question mark in a high-growth market, becomes a star if it wins share, turns into a cash cow when market growth slows, and finally a dog when it loses relevance in a low-growth market.",
+    "pyq": [
+      "December 2022"
+    ]
   },
   {
     "id": "u08-259",
@@ -5635,7 +5733,11 @@
     ],
     "answer": "d",
     "code": "A-3, B-4, C-1, D-2",
-    "explanation": "Measurable means the segment's size and profile can be quantified, substantial means it is worth serving, accessible means it can be reached, and differentiable means its response differs from other segments."
+    "explanation": "Measurable means the segment's size and profile can be quantified, substantial means it is worth serving, accessible means it can be reached, and differentiable means its response differs from other segments.",
+    "pyq": [
+      "October 2020",
+      "2021"
+    ]
   },
   {
     "id": "u08-285",
@@ -5719,7 +5821,10 @@
       "Sales promotion"
     ],
     "answer": "b",
-    "explanation": "The promotion mix consists of communication tools such as advertising, personal selling, sales promotion, public relations and direct marketing. Choosing intermediaries is a channel (place) decision."
+    "explanation": "The promotion mix consists of communication tools such as advertising, personal selling, sales promotion, public relations and direct marketing. Choosing intermediaries is a channel (place) decision.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u08-289",
@@ -6273,5 +6378,838 @@
     "answer": "c",
     "code": "3-2-5-1-4",
     "explanation": "In the framework, objectives (mission) come first, then budget (money), message, media and finally measurement of results."
+  },
+  {
+    "id": "u08-316",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "mcq",
+    "stem": "Which of the following is NOT one of the basic principles of marketing?",
+    "options": [
+      "The customer should be at the centre of the business",
+      "Markets consist of customers with identical needs",
+      "Customers buy benefits rather than products as such",
+      "Marketing is too important to be left to the marketing department alone"
+    ],
+    "answer": "b",
+    "explanation": "Markets are heterogeneous: customers differ in needs and wants, which is why firms segment and target. The other three are standard marketing principles.",
+    "pyq": [
+      "June 2024"
+    ]
+  },
+  {
+    "id": "u08-317",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "mcq",
+    "stem": "In services marketing, the customer need that is actually met by a service is called the:",
+    "options": [
+      "Service offer",
+      "Service level",
+      "Service benefit",
+      "Service expectation"
+    ],
+    "answer": "c",
+    "explanation": "The service benefit is the need the customer gets satisfied, such as safe arrival for an air traveller. The service offer is the package presented, and expectations are what the customer anticipates before delivery.",
+    "pyq": [
+      "June 2024"
+    ]
+  },
+  {
+    "id": "u08-318",
+    "unit": 8,
+    "topic": "u08-t05",
+    "type": "statements",
+    "stem": "Marketers increasingly use emotional rather than rational advertising appeals. Which of the following ideas support this shift?",
+    "items": [
+      "Consumers tend to ignore most advertisements.",
+      "Rational appeals often go unnoticed.",
+      "Emotional appeals can capture attention and build an attachment to the brand.",
+      "Consumers watch and carefully evaluate most advertisements they see."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 2 and 3 only",
+      "1, 3 and 4 only",
+      "2, 3 and 4 only",
+      "1, 2, 3 and 4"
+    ],
+    "answer": "a",
+    "explanation": "Kotler explains the use of emotional appeals by three ideas: consumers ignore most ads, rational appeals go unnoticed, and emotion can capture attention and foster attachment. Statement 4 contradicts the first idea.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u08-319",
+    "unit": 8,
+    "topic": "u08-t03",
+    "type": "statements",
+    "stem": "Consider the following statements about technological innovation:",
+    "items": [
+      "Most innovations are incremental improvements rather than radical breakthroughs.",
+      "Innovation involves putting ideas to commercial use, not merely inventing them.",
+      "Strong domestic rivalry and geographic concentration of firms tend to discourage innovation.",
+      "Introducing an innovation usually carries a high risk."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1 and 2 only",
+      "1, 2 and 4 only",
+      "2, 3 and 4 only",
+      "1, 3 and 4 only"
+    ],
+    "answer": "b",
+    "explanation": "Most innovation is incremental, it means commercialising ideas, and launching it is risky. Statement 3 is wrong: Porter argues that vigorous domestic rivalry and clustering of firms stimulate innovation.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u08-320",
+    "unit": 8,
+    "topic": "u08-t02",
+    "type": "matching",
+    "stem": "Match List I (targeting concept) with List II (meaning):",
+    "listI": [
+      "Target compatibility",
+      "Target attractiveness",
+      "Strategic targeting",
+      "Tactical targeting"
+    ],
+    "listII": [
+      "Deciding which customers the company will design and optimise its offering for",
+      "The ability of a segment to create superior value for the company",
+      "The company's ability to create superior value for customers in a segment",
+      "Deciding how to reach the chosen customers through communication and distribution"
+    ],
+    "prompt": "Choose the correct code:",
+    "options": [
+      "A-2, B-3, C-1, D-4",
+      "A-3, B-2, C-4, D-1",
+      "A-1, B-2, C-3, D-4",
+      "A-3, B-2, C-1, D-4"
+    ],
+    "answer": "d",
+    "code": "A-3, B-2, C-1, D-4",
+    "explanation": "Compatibility looks at what the company can do for the segment, attractiveness at what the segment can do for the company. Strategic targeting picks the customers to serve; tactical targeting finds ways to reach them.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u08-321",
+    "unit": 8,
+    "topic": "u08-t06",
+    "type": "ar",
+    "stem": "Assertion (A): The same shopper may buy a luxury watch from a premium boutique and paper towels from a discount store.",
+    "reason": "Reason (R): Consumers choose channels according to their own shopping goals as well as price, assortment and convenience, trading up for some purchases and trading down for others.",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "a",
+    "explanation": "Because channel choice depends on the shopper's goals for each purchase, one consumer can trade up to an upscale retailer for one product and trade down to a discounter for another. R explains A.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u08-322",
+    "unit": 8,
+    "topic": "u08-t05",
+    "type": "mcq",
+    "stem": "A line such as 'Call now' or 'Order today', placed in an advertisement to prompt an immediate response or sale, is called a:",
+    "options": [
+      "Call to action",
+      "Brand slogan",
+      "Teaser copy",
+      "Unique selling proposition"
+    ],
+    "answer": "a",
+    "explanation": "A call to action is any device that urges the audience to respond at once. A slogan sums up the brand, and a USP states its distinctive benefit.",
+    "pyq": [
+      "December 2023"
+    ]
+  },
+  {
+    "id": "u08-323",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "sequencing",
+    "stem": "Arrange the following gaps of the SERVQUAL (gaps) model of service quality in their standard order, Gap 1 to Gap 5:",
+    "items": [
+      "Gap between service-quality specifications and actual service delivery",
+      "Gap between customer expectations and management's perception of those expectations",
+      "Gap between perceived service and expected service",
+      "Gap between management's perception and the service-quality specifications it sets",
+      "Gap between service delivery and what external communications promise"
+    ],
+    "prompt": "Choose the correct sequence:",
+    "options": [
+      "4-2-1-5-3",
+      "2-1-4-5-3",
+      "2-4-1-5-3",
+      "2-4-5-1-3"
+    ],
+    "answer": "c",
+    "code": "2-4-1-5-3",
+    "explanation": "Parasuraman, Zeithaml and Berry's gaps run: expectations vs management perception, perception vs specifications, specifications vs delivery, delivery vs external communications, and finally perceived vs expected service.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u08-324",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "mcq",
+    "stem": "A market challenger avoids a head-on fight with the leader and instead moves into new technologies, new products or unserved markets that change the rules of competition. This is a:",
+    "options": [
+      "Frontal attack",
+      "Flank attack",
+      "Bypass attack",
+      "Encirclement attack"
+    ],
+    "answer": "c",
+    "explanation": "A bypass attack goes around the rival altogether, often by technological leapfrogging. A flank attack hits a weak spot of the rival, and frontal and encirclement attacks engage the rival directly.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u08-325",
+    "unit": 8,
+    "topic": "u08-t05",
+    "type": "statements",
+    "stem": "Jobber identifies several characteristics of modern selling. Which of the following are among them?",
+    "items": [
+      "Database and knowledge management",
+      "Brand extension",
+      "Customer relationship management",
+      "Satisfying needs and adding value"
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 2 and 3 only",
+      "2, 3 and 4 only",
+      "1 and 3 only",
+      "1, 3 and 4 only"
+    ],
+    "answer": "d",
+    "explanation": "Modern selling includes customer retention, database and knowledge management, CRM, problem solving and system selling, and satisfying needs and adding value. Brand extension is a branding decision, not a selling characteristic.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u08-326",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "statements",
+    "stem": "Which of the following are hallmarks of an effective marketing mix?",
+    "items": [
+      "It matches customer needs.",
+      "It creates a competitive advantage.",
+      "It offers the lowest price in the market.",
+      "Its elements are well blended and consistent with one another.",
+      "It matches the resources of the company."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 2 and 3 only",
+      "1, 2, 4 and 5 only",
+      "2, 3, 4 and 5 only",
+      "1, 3, 4 and 5 only"
+    ],
+    "answer": "b",
+    "explanation": "Jobber's four hallmarks are matching customer needs, creating a competitive advantage, being well blended and matching corporate resources. An effective mix need not carry the lowest price.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u08-327",
+    "unit": 8,
+    "topic": "u08-t08",
+    "type": "matching",
+    "stem": "Match List I (stage in Ford's model of buyer-seller relationship development) with List II (feature):",
+    "listI": [
+      "Pre-relationship stage",
+      "Early stage",
+      "Development stage",
+      "Long-term stage"
+    ],
+    "listII": [
+      "Mutual dependence between buyer and seller and a high level of commitment",
+      "The buyer evaluates a potential new supplier, concerned about the risk of change and its distance from that supplier",
+      "Uncertainty and distance fall as experience grows and deliveries increase",
+      "The potential supplier arranges trial deliveries, trying to reduce the buyer's perceived risk"
+    ],
+    "prompt": "Choose the correct code:",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-2, B-3, C-4, D-1",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "answer": "a",
+    "code": "A-2, B-4, C-3, D-1",
+    "explanation": "The relationship starts with the buyer weighing risk and distance, moves to trial dealings that reduce risk, then to falling uncertainty and distance, and ends in mutual dependence and commitment.",
+    "pyq": [
+      "June 2023"
+    ]
+  },
+  {
+    "id": "u08-328",
+    "unit": 8,
+    "topic": "u08-t07",
+    "type": "statements",
+    "stem": "To estimate current market demand, Kotler suggests that a firm should determine which of the following?",
+    "items": [
+      "Total market potential",
+      "Area market potential",
+      "The firm's advertising-to-sales ratio",
+      "Total industry sales and market shares"
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 2 and 3 only",
+      "2, 3 and 4 only",
+      "1, 2 and 4 only",
+      "1, 3 and 4 only"
+    ],
+    "answer": "c",
+    "explanation": "Current demand is estimated through total market potential, area (territory) market potential, and industry sales with the firm's market share. The advertising-to-sales ratio is a budgeting measure, not a demand estimate.",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u08-329",
+    "unit": 8,
+    "topic": "u08-t05",
+    "type": "statements",
+    "stem": "Consider the following statements about direct marketing:",
+    "items": [
+      "It is interactive and produces a measurable response from the customer.",
+      "It always depends on retailers to reach the final customer.",
+      "Globalisation of markets and the internet have helped it grow.",
+      "It is not tied to a particular location, since customers can respond from anywhere."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1 and 2 only",
+      "2, 3 and 4 only",
+      "1, 2 and 3 only",
+      "1, 3 and 4 only"
+    ],
+    "answer": "d",
+    "explanation": "Direct marketing reaches customers without intermediaries, so statement 2 is wrong. It is interactive, location-free and has grown with globalisation and the internet.",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u08-330",
+    "unit": 8,
+    "topic": "u08-t05",
+    "type": "statements",
+    "stem": "According to Kotler, an ideal advertising campaign would ensure which of the following?",
+    "items": [
+      "The right consumer is exposed to the right message at the right place and time.",
+      "The ad gets the consumer's attention without distracting from the intended message.",
+      "The ad reflects the consumer's level of understanding of, and behaviour with, the product and brand.",
+      "The ad packs in the maximum possible product information.",
+      "The ad motivates consumers to consider buying the brand."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 2, 3 and 5 only",
+      "1, 2 and 4 only",
+      "2, 3, 4 and 5 only",
+      "1, 3, 4 and 5 only"
+    ],
+    "answer": "a",
+    "explanation": "Kotler's ideal campaign reaches the right consumer at the right time, holds attention without distraction, fits the consumer's understanding, positions the brand, motivates purchase consideration and builds brand associations. Cramming in maximum information is not a goal.",
+    "pyq": [
+      "December 2022"
+    ]
+  },
+  {
+    "id": "u08-331",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "statements",
+    "stem": "Prahalad and Hamel suggest tests for identifying a firm's core competence. Which of the following are among them?",
+    "items": [
+      "It provides potential access to a wide variety of markets.",
+      "It makes a significant contribution to the benefits customers perceive.",
+      "It relates to one product rather than to many.",
+      "It is difficult for competitors to imitate."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 2 and 3 only",
+      "1, 2 and 4 only",
+      "2, 3 and 4 only",
+      "1, 3 and 4 only"
+    ],
+    "answer": "b",
+    "explanation": "A core competence opens up many markets, adds to perceived customer benefits and is hard to copy. It underlies several products, so statement 3 is wrong.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-332",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "mcq",
+    "stem": "In Lovelock's classification of services, which of the following is a people-processing service, involving tangible actions directed at the customer's body?",
+    "options": [
+      "Legal advice",
+      "Freight forwarding",
+      "Television broadcasting",
+      "Health care"
+    ],
+    "answer": "d",
+    "explanation": "Health care acts physically on the customer, who must be present. Legal advice is information processing, freight forwarding is possession processing and broadcasting is mental-stimulus processing.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-333",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "matching",
+    "stem": "Match List I (Lovelock's category of service) with List II (example):",
+    "listI": [
+      "People processing",
+      "Possession processing",
+      "Mental-stimulus processing",
+      "Information processing"
+    ],
+    "listII": [
+      "Legal advice and accounting",
+      "Hospital care and passenger air travel",
+      "Education and entertainment broadcasts",
+      "Laundry and equipment repair"
+    ],
+    "prompt": "Choose the correct code:",
+    "options": [
+      "A-2, B-3, C-4, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-2, B-4, C-3, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "answer": "c",
+    "code": "A-2, B-4, C-3, D-1",
+    "explanation": "People processing acts on bodies, possession processing on physical belongings, mental-stimulus processing on minds, and information processing on intangible assets such as legal and financial records.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-334",
+    "unit": 8,
+    "topic": "u08-t06",
+    "type": "mcq",
+    "stem": "Which of the following is NOT consistent with the supply chain management approach?",
+    "options": [
+      "Sharing risks and rewards with channel partners over the long term",
+      "Spreading purchases over a large number of suppliers to keep them competing",
+      "Jointly reducing the inventories held across the channel",
+      "Sharing demand information with suppliers and distributors"
+    ],
+    "answer": "b",
+    "explanation": "Supply chain management relies on a small number of close, long-term partners. A wide supplier base used to make suppliers compete belongs to the traditional, arm's-length approach.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-335",
+    "unit": 8,
+    "topic": "u08-t06",
+    "type": "statements",
+    "stem": "Which of the following are environmental factors that influence channel design and distribution decisions?",
+    "items": [
+      "State of the economy",
+      "The company's own financial resources",
+      "Legal and regulatory constraints",
+      "Technological and infrastructure developments"
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1, 2 and 3 only",
+      "2, 3 and 4 only",
+      "1, 3 and 4 only",
+      "1, 2, 3 and 4"
+    ],
+    "answer": "c",
+    "explanation": "Economic conditions, laws and regulations, and technology and infrastructure lie outside the firm. The firm's financial resources are a company characteristic, a separate group of channel-design factors.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-336",
+    "unit": 8,
+    "topic": "u08-t07",
+    "type": "sequencing",
+    "stem": "Arrange the following steps of a market feasibility study in the correct order:",
+    "items": [
+      "Estimate the cost of serving the market segment",
+      "Calculate the break-even price and sales volume from costs and expected revenue",
+      "Estimate demand in the target market at different price levels",
+      "Forecast sales using the demand estimate and an analysis of competitors"
+    ],
+    "prompt": "Choose the correct sequence:",
+    "options": [
+      "3-1-4-2",
+      "4-3-1-2",
+      "3-4-2-1",
+      "3-4-1-2"
+    ],
+    "answer": "d",
+    "code": "3-4-1-2",
+    "explanation": "Demand at different prices is estimated first and turned into a sales forecast using competitive analysis. The cost of serving the segment is then estimated, and break-even price and volume are worked out last.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-337",
+    "unit": 8,
+    "topic": "u08-t06",
+    "type": "matching",
+    "stem": "Match List I (combination of channel value added and market growth rate) with List II (stage of the product life cycle):",
+    "listI": [
+      "High value added, low market growth",
+      "High value added, high market growth",
+      "Low value added, high market growth",
+      "Low value added, low market growth"
+    ],
+    "listII": [
+      "Maturity",
+      "Introduction",
+      "Decline",
+      "Growth"
+    ],
+    "prompt": "Choose the correct code:",
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "answer": "b",
+    "code": "A-2, B-4, C-1, D-3",
+    "explanation": "In Kotler's channel-evolution view, new products need high value-added channels in introduction and growth, and move to low value-added mass channels in maturity and decline as market growth first stays high and then falls.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-338",
+    "unit": 8,
+    "topic": "u08-t03",
+    "type": "mcq",
+    "stem": "In Kotler's six-level product hierarchy, illustrated with financial services, life insurance is an example of a:",
+    "options": [
+      "Product family",
+      "Product class",
+      "Product line",
+      "Product type"
+    ],
+    "answer": "c",
+    "explanation": "In the example, security is the need family, savings and income the product family, financial instruments the product class, life insurance the product line, term life the product type and a named policy the item.",
+    "pyq": [
+      "2021"
+    ]
+  },
+  {
+    "id": "u08-339",
+    "unit": 8,
+    "topic": "u08-t05",
+    "type": "mcq",
+    "stem": "Using the telephone and call centres to sell directly to consumers and business customers is a form of:",
+    "options": [
+      "Direct marketing",
+      "Viral marketing",
+      "Publicity",
+      "Sales promotion"
+    ],
+    "answer": "a",
+    "explanation": "Telemarketing contacts customers directly and seeks an immediate response, so it is a direct marketing tool, like direct mail and catalogue marketing.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u08-340",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "sequencing",
+    "stem": "Arrange the steps of Kotler and Armstrong's five-step model of the marketing process in the correct order:",
+    "items": [
+      "Design a customer-driven marketing strategy",
+      "Capture value from customers to create profits and customer equity",
+      "Understand the marketplace and customer needs and wants",
+      "Build profitable relationships and create customer delight",
+      "Construct an integrated marketing programme that delivers superior value"
+    ],
+    "prompt": "Choose the correct sequence:",
+    "options": [
+      "3-5-1-4-2",
+      "1-3-5-4-2",
+      "3-1-4-5-2",
+      "3-1-5-4-2"
+    ],
+    "answer": "d",
+    "code": "3-1-5-4-2",
+    "explanation": "The firm first understands the market, then designs a strategy, builds a marketing programme, builds customer relationships, and finally captures value in return.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u08-341",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "mcq",
+    "stem": "Position, flank, pre-emptive, counter-offensive, mobile and contraction defence are strategies used mainly by a:",
+    "options": [
+      "Market challenger",
+      "Market leader",
+      "Market follower",
+      "Market nicher"
+    ],
+    "answer": "b",
+    "explanation": "These are Kotler's six defence strategies by which a market leader protects its current share. Challengers use attack strategies instead.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u08-342",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "statements",
+    "stem": "Consider the following statements about delivering customer value:",
+    "items": [
+      "A company working alone can create all the value its customers seek.",
+      "A company must work within a wider network of suppliers, distributors and customers to create customer value.",
+      "Competition is increasingly between entire value delivery networks rather than individual companies.",
+      "Partner relationship management helps the network deliver superior value."
+    ],
+    "prompt": "Which of the above statements are correct?",
+    "options": [
+      "1 and 2 only",
+      "1, 2 and 3 only",
+      "2 and 3 only",
+      "2, 3 and 4 only"
+    ],
+    "answer": "d",
+    "explanation": "Statement 1 is wrong: no firm can create customer value alone, so it builds a value delivery network with partners. Networks, not single firms, now compete with each other.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u08-343",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "mcq",
+    "stem": "A hotel charges a guest for a confirmed booking even when the guest does not arrive, because an unused room-night cannot be stored and sold later. This reflects which characteristic of services?",
+    "options": [
+      "Inseparability",
+      "Intangibility",
+      "Variability",
+      "Perishability"
+    ],
+    "answer": "d",
+    "explanation": "Services cannot be stored, so capacity left unused at the time is lost for good. No-show charges respond to this perishability.",
+    "pyq": [
+      "October 2020"
+    ]
+  },
+  {
+    "id": "u08-344",
+    "unit": 8,
+    "topic": "u08-t06",
+    "type": "mcq",
+    "stem": "In recent years, the major gains in logistics efficiency have come mainly from:",
+    "options": [
+      "Advances in information technology",
+      "Lower fuel prices",
+      "Larger fleets of commercial vehicles",
+      "Smaller product ranges"
+    ],
+    "answer": "a",
+    "explanation": "Kotler notes that the biggest efficiency gains in logistics have come from information technology, such as computers, barcodes, RFID and electronic data interchange.",
+    "pyq": [
+      "October 2020",
+      "December 2019"
+    ]
+  },
+  {
+    "id": "u08-345",
+    "unit": 8,
+    "topic": "u08-t09",
+    "type": "matching",
+    "stem": "Match List I (element in the 7Cs of effective website design) with List II (meaning):",
+    "listI": [
+      "Context",
+      "Community",
+      "Customisation",
+      "Connection"
+    ],
+    "listII": [
+      "Degree to which the site is linked to other sites",
+      "Ability of the site to tailor itself to different users or let users personalise it",
+      "Layout and design of the site",
+      "Ways in which the site enables user-to-user communication"
+    ],
+    "prompt": "Choose the correct code:",
+    "options": [
+      "A-3, B-2, C-4, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-4, C-2, D-3"
+    ],
+    "answer": "c",
+    "code": "A-3, B-4, C-2, D-1",
+    "explanation": "In Rayport and Jaworski's 7Cs, context is layout and design, community is user-to-user communication, customisation is tailoring to users, and connection is links to other sites.",
+    "pyq": [
+      "October 2020",
+      "December 2019"
+    ]
+  },
+  {
+    "id": "u08-346",
+    "unit": 8,
+    "topic": "u08-t06",
+    "type": "sequencing",
+    "stem": "Arrange the following steps of market-logistics planning in the correct order:",
+    "items": [
+      "Implement the solution with the right information systems, equipment, policies and procedures",
+      "Decide on the company's value proposition to customers",
+      "Develop operational excellence in sales forecasting, warehousing, transport and materials management",
+      "Select the best channel design and network strategy for reaching customers"
+    ],
+    "prompt": "Choose the correct sequence:",
+    "options": [
+      "2-3-4-1",
+      "2-4-3-1",
+      "4-2-3-1",
+      "2-4-1-3"
+    ],
+    "answer": "b",
+    "code": "2-4-3-1",
+    "explanation": "Kotler's four steps start with the value proposition, then channel and network design, then operational excellence, and end with implementation through systems and procedures.",
+    "pyq": [
+      "October 2020",
+      "December 2019"
+    ]
+  },
+  {
+    "id": "u08-347",
+    "unit": 8,
+    "topic": "u08-t06",
+    "type": "ar",
+    "stem": "Assertion (A): A firm that switches from rail to air freight may lower its total distribution cost even though its transport bill rises.",
+    "reason": "Reason (R): Faster and more reliable delivery lets the firm carry smaller inventories and less safety stock, cutting inventory-holding cost.",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "a",
+    "explanation": "Logistics costs trade off against one another. The saving in inventory cost from quicker delivery can exceed the extra freight, which is why the total-cost view matters. R explains A.",
+    "pyq": [
+      "December 2019"
+    ]
+  },
+  {
+    "id": "u08-348",
+    "unit": 8,
+    "topic": "u08-t08",
+    "type": "mcq",
+    "stem": "Consumer behaviour covers the activities people undertake with products and services. Which of the following lies outside its scope?",
+    "options": [
+      "Obtaining products",
+      "Using or consuming products",
+      "Disposing of products after use",
+      "Manufacturing products"
+    ],
+    "answer": "d",
+    "explanation": "Consumer behaviour is about obtaining, consuming and disposing of products and services. Manufacturing is a producer activity.",
+    "pyq": [
+      "June 2019"
+    ]
+  },
+  {
+    "id": "u08-349",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "mcq",
+    "stem": "The difference between a prospective customer's evaluation of all the benefits and all the costs of an offering, compared with the alternatives, is called:",
+    "options": [
+      "Customer perceived value",
+      "Customer satisfaction",
+      "Customer delight",
+      "Customer expectation"
+    ],
+    "answer": "a",
+    "explanation": "Customer perceived value weighs total customer benefit (product, service, personnel, image) against total customer cost (money, time, energy, psychological). Satisfaction is judged after purchase, against expectations.",
+    "pyq": [
+      "June 2019"
+    ]
+  },
+  {
+    "id": "u08-350",
+    "unit": 8,
+    "topic": "u08-t09",
+    "type": "mcq",
+    "stem": "Which of the following is NOT a stage of the customer relationship life cycle?",
+    "options": [
+      "Customer acquisition",
+      "Customer development",
+      "Customer satisfaction",
+      "Customer retention"
+    ],
+    "answer": "c",
+    "explanation": "The relationship life cycle moves through acquiring, developing and retaining customers. Satisfaction is an outcome that firms measure at every stage, not a stage in itself.",
+    "pyq": [
+      "June 2019"
+    ]
+  },
+  {
+    "id": "u08-351",
+    "unit": 8,
+    "topic": "u08-t01",
+    "type": "ar",
+    "stem": "Assertion (A): Adequate service is the minimum level of service a customer is willing to accept.",
+    "reason": "Reason (R): The range between desired service and adequate service is called the zone of tolerance.",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "b",
+    "explanation": "Both are true: adequate service is the threshold of acceptable service, and the band between it and desired service is the zone of tolerance. R defines the zone but does not explain why adequate service is the minimum.",
+    "pyq": [
+      "December 2025"
+    ]
   }
 ]

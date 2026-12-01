@@ -14,6 +14,7 @@ const AR_OPTIONS = [
 ];
 const TYPES = ["mcq", "ar", "statements", "matching", "sequencing"];
 const LETTERS = ["a", "b", "c", "d"];
+const PYQ_SESSION = /^((January|February|March|April|May|June|July|August|September|October|November|December) )?\d{4}$/;
 
 const files = process.argv.slice(2).length
   ? process.argv.slice(2)
@@ -50,6 +51,7 @@ for (const file of files) {
   const byTopic: Record<string, number> = {};
   const byAnswer: Record<string, number> = {};
   let numerical = 0;
+  let pyq = 0;
 
   for (const q of data) {
     const id = q.id ?? "(no id)";
@@ -70,6 +72,9 @@ for (const file of files) {
       if (q.options.some((o: string) => /^[a-d]\)\s/.test(o))) err(id, 'options must not start with "a) "');
       if (new Set(q.options).size !== 4) err(id, "duplicate options");
     }
+    if ("pyq" in q && (!Array.isArray(q.pyq) || !q.pyq.length || q.pyq.some((s: unknown) => typeof s !== "string" || !PYQ_SESSION.test(s))))
+      err(id, 'pyq must be a non-empty array like ["June 2024", "December 2025"]');
+    else if (q.pyq && new Set(q.pyq).size !== q.pyq.length) err(id, "duplicate pyq session");
     if (!LETTERS.includes(q.answer)) err(id, `bad answer "${q.answer}"`);
     if (typeof q.explanation !== "string" || q.explanation.length < 20) err(id, "explanation missing/too short");
 
@@ -96,11 +101,12 @@ for (const file of files) {
     byTopic[q.topic] = (byTopic[q.topic] ?? 0) + 1;
     byAnswer[q.answer] = (byAnswer[q.answer] ?? 0) + 1;
     if (q.numerical) numerical++;
+    if (q.pyq) pyq++;
   }
 
   console.log(`  ${data.length} questions`);
   console.log(`  types:   ${TYPES.map((t) => `${t}=${byType[t] ?? 0}`).join("  ")}`);
-  console.log(`  numerical: ${numerical}  non-numerical: ${data.length - numerical}`);
+  console.log(`  numerical: ${numerical}  non-numerical: ${data.length - numerical}  previous-year: ${pyq}`);
   console.log(`  answers: ${LETTERS.map((l) => `${l}=${byAnswer[l] ?? 0}`).join("  ")}`);
   console.log(`  topics:  ${unit.topics.map((t) => `${t.id.slice(4)}=${byTopic[t.id] ?? 0}`).join("  ")}`);
   const empty = unit.topics.filter((t) => !byTopic[t.id]);

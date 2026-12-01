@@ -22,8 +22,8 @@ export function getQuestion(id: string): Question | undefined {
 
 /** Strip everything that would reveal the answer or topic during the exam. */
 export function toExamQuestion(q: Question): ExamQuestion {
-  const { id, type, stem, reason, items, listI, listII, prompt, options } = q;
-  return { id, type, stem, reason, items, listI, listII, prompt, options };
+  const { id, type, stem, reason, items, listI, listII, prompt, options, pyq } = q;
+  return { id, type, stem, reason, items, listI, listII, prompt, options, pyq };
 }
 
 /** Question counts per unit and sub-topic, safe to send to the browser. */

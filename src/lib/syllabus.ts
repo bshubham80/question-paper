@@ -125,6 +125,7 @@ export const SYLLABUS: Unit[] = [
     "Information Technology Act, 2000 and intellectual property rights",
     "Goods and Services Tax (GST)",
     "Foreign Exchange Management Act, 1999",
+    "Right to Information Act, 2005",
   ]),
   unit(10, "Income Tax and Corporate Tax Planning", [
     "Basic concepts, residential status and incidence of tax",

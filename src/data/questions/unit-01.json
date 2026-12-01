@@ -13,7 +13,10 @@
       "Political stability of the country"
     ],
     "answer": "a",
-    "explanation": "Suppliers directly affect a firm's day-to-day operations and form part of its micro (task) environment. Fiscal policy, demography and political stability are macro forces that affect all firms broadly."
+    "explanation": "Suppliers directly affect a firm's day-to-day operations and form part of its micro (task) environment. Fiscal policy, demography and political stability are macro forces that affect all firms broadly.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-002",
@@ -68,7 +71,10 @@
       "1, 2 and 4 only"
     ],
     "answer": "d",
-    "explanation": "Statements 1, 2 and 4 are correct. Competitors are part of the micro (task) environment because they directly affect the firm, so statement 3 is wrong."
+    "explanation": "Statements 1, 2 and 4 are correct. Competitors are part of the micro (task) environment because they directly affect the firm, so statement 3 is wrong.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-005",
@@ -621,7 +627,10 @@
       "Stages of the product life cycle"
     ],
     "answer": "c",
-    "explanation": "The Heckscher-Ohlin theory says a country exports goods that make intensive use of its abundant factor. Absolute cost is Adam Smith's basis, and technology gaps and the product life cycle belong to later theories."
+    "explanation": "The Heckscher-Ohlin theory says a country exports goods that make intensive use of its abundant factor. Absolute cost is Adam Smith's basis, and technology gaps and the product life cycle belong to later theories.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-032",
@@ -638,7 +647,10 @@
       "A is false but R is true"
     ],
     "answer": "d",
-    "explanation": "A is false: Leontief found that US exports were relatively labour-intensive. That result is what made it a paradox against the Heckscher-Ohlin theory, so R is true."
+    "explanation": "A is false: Leontief found that US exports were relatively labour-intensive. That result is what made it a paradox against the Heckscher-Ohlin theory, so R is true.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-033",
@@ -745,7 +757,10 @@
       "A short-term investment horizon"
     ],
     "answer": "a",
-    "explanation": "FDI reflects a lasting interest and managerial influence in the investee enterprise. FPI is a passive, more liquid holding of securities made for financial return."
+    "explanation": "FDI reflects a lasting interest and managerial influence in the investee enterprise. FPI is a passive, more liquid holding of securities made for financial return.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-038",
@@ -829,7 +844,10 @@
     ],
     "answer": "c",
     "code": "A-3, B-1, C-4, D-2",
-    "explanation": "Horizontal FDI copies the home activity abroad, vertical FDI moves up or down the value chain, conglomerate FDI enters unrelated businesses, and round tripping disguises domestic money as foreign investment."
+    "explanation": "Horizontal FDI copies the home activity abroad, vertical FDI moves up or down the value chain, conglomerate FDI enters unrelated businesses, and round tripping disguises domestic money as foreign investment.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-042",
@@ -1683,7 +1701,10 @@
     ],
     "answer": "d",
     "code": "A-2, B-3, C-4, D-1",
-    "explanation": "Internal factors lie within the firm, micro factors directly touch its operations, macro factors affect all firms in the country, and the global environment brings in exchange rates and foreign competition."
+    "explanation": "Internal factors lie within the firm, micro factors directly touch its operations, macro factors affect all firms in the country, and the global environment brings in exchange rates and foreign competition.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-085",
@@ -2892,7 +2913,10 @@
     ],
     "answer": "d",
     "code": "2-4-3-1",
-    "explanation": "Heckscher-Ohlin (1919/1933), Leontief's test using 1947 US data (published 1953), Vernon's product life cycle (1966), and Porter's Competitive Advantage of Nations (1990)."
+    "explanation": "Heckscher-Ohlin (1919/1933), Leontief's test using 1947 US data (published 1953), Vernon's product life cycle (1966), and Porter's Competitive Advantage of Nations (1990).",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-145",
@@ -3298,7 +3322,10 @@
       "1 and 2 only"
     ],
     "answer": "c",
-    "explanation": "FPI is a passive financial investment in equity or debt securities, so 1 and 3 are correct. Gaining a majority holding is inconsistent with portfolio investment, so 2 is false."
+    "explanation": "FPI is a passive financial investment in equity or debt securities, so 1 and 3 are correct. Gaining a majority holding is inconsistent with portfolio investment, so 2 is false.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-168",
@@ -4005,7 +4032,10 @@
     ],
     "answer": "b",
     "code": "A-3, B-4, C-1, D-2",
-    "explanation": "Offshoring relocates an activity abroad, outsourcing hands it to an external provider, greenfield means building new facilities, and brownfield means taking over existing ones."
+    "explanation": "Offshoring relocates an activity abroad, outsourcing hands it to an external provider, greenfield means building new facilities, and brownfield means taking over existing ones.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-202",
@@ -4332,7 +4362,10 @@
       "A is false but R is true"
     ],
     "answer": "d",
-    "explanation": "ASEAN members reduce tariffs on each other's goods through AFTA but each keeps its own external tariff, so ASEAN is not a customs union. A is false and R is true."
+    "explanation": "ASEAN members reduce tariffs on each other's goods through AFTA but each keeps its own external tariff, so ASEAN is not a customs union. A is false and R is true.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-221",
@@ -4434,7 +4467,10 @@
       "1, 2 and 3"
     ],
     "answer": "a",
-    "explanation": "SAARC began with the Dhaka summit of 1985 and SAFTA developed from the preferential SAPTA. SAFTA is a free trade area and does not have a common external tariff, so statement 3 is false."
+    "explanation": "SAARC began with the Dhaka summit of 1985 and SAFTA developed from the preferential SAPTA. SAFTA is a free trade area and does not have a common external tariff, so statement 3 is false.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-226",
@@ -5225,7 +5261,10 @@
     ],
     "answer": "c",
     "code": "2-3-1-4",
-    "explanation": "The IT Act was passed in 2000, the Competition Act in 2002, the RTI Act in 2005 and the Companies Act, replacing the 1956 Act, in 2013."
+    "explanation": "The IT Act was passed in 2000, the Competition Act in 2002, the RTI Act in 2005 and the Companies Act, replacing the 1956 Act, in 2013.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-263",
@@ -6586,7 +6625,10 @@
       "A is false but R is true"
     ],
     "answer": "a",
-    "explanation": "Each transaction has a matching credit and debit entry, so total credits equal total debits. Imbalances appear only within sub-accounts, not in the total."
+    "explanation": "Each transaction has a matching credit and debit entry, so total credits equal total debits. Imbalances appear only within sub-accounts, not in the total.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u01-332",

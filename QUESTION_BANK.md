@@ -26,6 +26,7 @@ Each file is a JSON array of objects matching `Question` in `src/lib/types.ts`:
 | `answer` | `"a"`–`"d"` |
 | `code` | matching/sequencing only: identical to the text of the correct option, e.g. `"A-2, B-1, C-4, D-3"` or `"2-1-3-4"` |
 | `explanation` | 1–3 sentences: why the answer is right (and, where useful, why a tempting option is wrong) |
+| `pyq` | optional: past UGC NET sessions that asked this same point, e.g. `["June 2024", "December 2025"]` (month in full, or just the year when the paper gives none). Shown as a "Previous year" badge. Leave it out when no past paper asked it |
 
 AR options are always the standard four, verbatim:
 1. `Both A and R are true and R is the correct explanation of A`

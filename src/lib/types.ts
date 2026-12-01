@@ -21,6 +21,7 @@ export interface Question {
   answer: Letter;
   code?: string; // matching/sequencing code of the correct option, e.g. "A-2, B-1, C-4, D-3"
   explanation: string;
+  pyq?: string[]; // past UGC NET sessions that asked this point, e.g. ["June 2024", "December 2025"]
 }
 
 /** Question as sent to the exam screen: no answer, code or explanation. */

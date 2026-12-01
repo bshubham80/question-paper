@@ -250,7 +250,10 @@
     ],
     "answer": "b",
     "code": "A-4, B-3, C-2, D-1",
-    "explanation": "Taylor is the father of scientific management; Fayol of administrative management; Weber proposed the ideal-type bureaucracy; Mayo led the Hawthorne studies that began the human relations approach."
+    "explanation": "Taylor is the father of scientific management; Fayol of administrative management; Weber proposed the ideal-type bureaucracy; Mayo led the Hawthorne studies that began the human relations approach.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u06-013",
@@ -472,7 +475,10 @@
     ],
     "answer": "d",
     "code": "A-1, B-4, C-2, D-3",
-    "explanation": "The Managerial Grid is Blake and Mouton's; path–goal theory is House's; the readiness-based situational model is Hersey and Blanchard's; the boss-centred to subordinate-centred continuum is Tannenbaum and Schmidt's."
+    "explanation": "The Managerial Grid is Blake and Mouton's; path–goal theory is House's; the readiness-based situational model is Hersey and Blanchard's; the boss-centred to subordinate-centred continuum is Tannenbaum and Schmidt's.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u06-024",
@@ -638,7 +644,10 @@
     ],
     "answer": "c",
     "code": "2-4-5-3-1",
-    "explanation": "Maslow's order from the base up is physiological, safety, social, esteem and self-actualisation."
+    "explanation": "Maslow's order from the base up is physiological, safety, social, esteem and self-actualisation.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u06-032",
@@ -1749,7 +1758,10 @@
     ],
     "answer": "c",
     "code": "3-1-4-2",
-    "explanation": "Standards come first; performance is then measured and compared with them, and corrective action follows where deviations are found."
+    "explanation": "Standards come first; performance is then measured and compared with them, and corrective action follows where deviations are found.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u06-089",
@@ -2426,7 +2438,10 @@
       "Safety needs"
     ],
     "answer": "a",
-    "explanation": "Relatedness covers the need for satisfying interpersonal relationships; existence covers physiological and material safety needs, and growth covers internal esteem and self-actualisation."
+    "explanation": "Relatedness covers the need for satisfying interpersonal relationships; existence covers physiological and material safety needs, and growth covers internal esteem and self-actualisation.",
+    "pyq": [
+      "December 2025"
+    ]
   },
   {
     "id": "u06-125",
@@ -6946,5 +6961,79 @@
     "answer": "d",
     "code": "3-4-1-2",
     "explanation": "Works committees date from 1947, the Joint Management Councils scheme from 1958, shop and joint councils from 1975, and Article 43A was inserted by the 42nd Amendment in 1976."
+  },
+  {
+    "id": "u06-351",
+    "unit": 6,
+    "topic": "u06-t01",
+    "type": "ar",
+    "stem": "Assertion (A): Brainstorming is used when a group needs to come up with a large number of alternative solutions to a problem.",
+    "reason": "Reason (R): In a brainstorming session members put forward as many ideas as they can, and criticism or evaluation of the ideas is held back until later.",
+    "prompt": "Choose the correct option:",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "a",
+    "explanation": "Brainstorming (Osborn) is an idea-generation technique. Because judgement is deferred, members are not inhibited and many alternatives emerge, which is exactly why it suits the purpose stated in A.",
+    "pyq": [
+      "June 2019"
+    ]
+  },
+  {
+    "id": "u06-352",
+    "unit": 6,
+    "topic": "u06-t02",
+    "type": "mcq",
+    "stem": "Organisational behaviour texts classify conflict by what it is about: the content and goals of work, interpersonal relations, or the way work gets done. Which of the following is NOT one of these types of conflict?",
+    "options": [
+      "Task conflict",
+      "Process conflict",
+      "Product conflict",
+      "Relationship conflict"
+    ],
+    "answer": "c",
+    "explanation": "Robbins distinguishes task conflict (content and goals of work), relationship conflict (interpersonal) and process conflict (how work is done). Product conflict is not a recognised type.",
+    "pyq": [
+      "December 2025"
+    ]
+  },
+  {
+    "id": "u06-353",
+    "unit": 6,
+    "topic": "u06-t06",
+    "type": "mcq",
+    "stem": "Werther and Davis group the objectives of human resource management into four categories. These are:",
+    "options": [
+      "Societal, organisational, functional and group",
+      "Societal, organisational, functional and personal",
+      "Economic, organisational, group and personal",
+      "Societal, departmental, functional and group"
+    ],
+    "answer": "b",
+    "explanation": "The four HRM objectives are societal (meeting society's needs ethically), organisational (helping the firm be effective), functional (keeping the HR department's contribution appropriate) and personal (helping employees meet their goals). Group objectives are not one of them.",
+    "pyq": [
+      "December 2025"
+    ]
+  },
+  {
+    "id": "u06-354",
+    "unit": 6,
+    "topic": "u06-t02",
+    "type": "mcq",
+    "stem": "Charles Handy described four types of organisational culture. Which of the following is NOT one of them?",
+    "options": [
+      "Power culture",
+      "Role culture",
+      "Task culture",
+      "Clan culture"
+    ],
+    "answer": "d",
+    "explanation": "Handy's four cultures are power, role, task and person. Clan culture comes from Cameron and Quinn's competing values framework, not from Handy.",
+    "pyq": [
+      "December 2025"
+    ]
   }
 ]
