@@ -145,7 +145,7 @@ test.describe("retry mistakes", () => {
     await expect(page).toHaveURL(/\/results\//);
 
     await page.goto("/new");
-    const retry = page.getByRole("checkbox", { name: /Only questions I got wrong last time/ });
+    const retry = page.getByRole("checkbox", { name: /^Retry my mistakes/ });
     await expect(retry).toBeEnabled();
     await retry.check();
     const n = Number((await available(page).textContent())!.split(" ")[0]);

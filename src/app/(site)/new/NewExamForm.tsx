@@ -252,7 +252,7 @@ export function NewExamForm({
             onChange={() => setMistakesOnly((v) => !v)}
           />
           <span className="min-w-0 flex-1 leading-snug">
-            <span className="font-medium">Only questions I got wrong last time</span>
+            <span className="font-medium">Retry my mistakes</span>
             <span className="block text-xs text-muted">Questions whose most recent answer was wrong, from the units and type above.</span>
           </span>
           <span className="text-xs tabular-nums text-muted">{mistakeCount}</span>
