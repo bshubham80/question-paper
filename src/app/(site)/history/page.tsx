@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { listAttempts, type Attempt } from "@/lib/attempts";
 import { describeScope, formatDateTime, formatDuration, pct } from "@/lib/format";
-import { examSetupLabel, KIND_LABELS, SETUPS } from "@/lib/setups";
+import { examSetupLabel, KIND_LABELS, MISTAKES_LABEL, SETUPS } from "@/lib/setups";
 import { UnitFilter } from "./UnitFilter";
 
 export const dynamic = "force-dynamic";
@@ -72,6 +72,7 @@ export default async function HistoryPage({ searchParams }: { searchParams: Prom
                       <td className="whitespace-nowrap px-4 py-3 text-muted">
                         {a.kind === "numerical" ? KIND_LABELS.numerical.label : SETUPS[a.setup].label}
                         {a.kind === "non-numerical" && <div className="text-xs">{KIND_LABELS[a.kind].label}</div>}
+                        {a.mistakesOnly && <div className="text-xs">{MISTAKES_LABEL}</div>}
                       </td>
                       <td className="whitespace-nowrap px-4 py-3 text-right tabular-nums">
                         {done ? (
@@ -113,7 +114,7 @@ function HistoryCard({ a }: { a: Attempt }) {
         <div className="min-w-0">
           <div className="font-medium">{describeScope(a)}</div>
           <div className="mt-0.5 text-xs text-muted">
-            {formatDateTime(a.startedAt)} · {a.mode === "topic" ? "By topic" : "Across subjects"} · {examSetupLabel(a.kind, a.setup)}
+            {formatDateTime(a.startedAt)} · {a.mode === "topic" ? "By topic" : "Across subjects"} · {examSetupLabel(a.kind, a.setup, a.mistakesOnly)}
           </div>
         </div>
         <div className="shrink-0 text-right tabular-nums">

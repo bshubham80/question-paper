@@ -208,7 +208,8 @@ test.describe("C. new exam page", () => {
 
   test("all 10 units fit in about one screen, with large checkboxes", async ({ page }) => {
     await page.goto("/new");
-    const boxes = page.getByRole("checkbox");
+    // The unit boxes in step 1; the page has other checkboxes further down.
+    const boxes = page.locator("section").filter({ has: page.getByRole("heading", { name: "What to practise" }) }).getByRole("checkbox");
     await expect(boxes).toHaveCount(SYLLABUS.length);
     const first = (await boxes.first().boundingBox())!;
     const last = (await boxes.last().boundingBox())!;

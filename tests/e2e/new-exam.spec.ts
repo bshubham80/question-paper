@@ -4,6 +4,9 @@ import { SYLLABUS } from "../../src/lib/syllabus";
 import { TOTAL, numericalCount, topicCount, unitCount } from "./bank";
 
 const unitBox = (page: Page, n: number) => page.getByRole("checkbox", { name: new RegExp(`^${n}\\. `) });
+/** Unit or topic checkboxes in step 1 (the page has other checkboxes further down). */
+const scopeBoxes = (page: Page) =>
+  page.locator("section").filter({ has: page.getByRole("heading", { name: "What to practise" }) }).getByRole("checkbox");
 const startButton = (page: Page) => page.getByRole("button", { name: /^Start exam/ });
 const available = (page: Page) => page.getByText(/^\d+ available$/);
 const unitSelect = (page: Page) => page.getByLabel("Unit", { exact: true });
@@ -127,6 +130,32 @@ test.describe("question type", () => {
   });
 });
 
+test.describe("retry mistakes", () => {
+  test("after wrong answers, an exam can be built from just those questions", async ({ page }) => {
+    // Answer "a" to every question of a 10-question exam, so some are wrong.
+    await page.getByLabel("Custom number of questions").fill("10");
+    await startButton(page).click();
+    await expect(page).toHaveURL(/\/exam\//);
+    for (let i = 0; i < 10; i++) {
+      await page.keyboard.press("a");
+      if (i < 9) await page.keyboard.press("ArrowRight");
+    }
+    await page.locator("header").getByRole("button", { name: "Submit" }).click();
+    await page.getByRole("dialog").getByRole("button", { name: "Submit" }).click();
+    await expect(page).toHaveURL(/\/results\//);
+
+    await page.goto("/new");
+    const retry = page.getByRole("checkbox", { name: /Only questions I got wrong last time/ });
+    await expect(retry).toBeEnabled();
+    await retry.check();
+    const n = Number((await available(page).textContent())!.split(" ")[0]);
+    expect(n).toBeGreaterThan(0);
+    await startButton(page).click();
+    await expect(page).toHaveURL(/\/exam\//);
+    await expect(page.getByText(/^Retry mistakes · /).first()).toBeAttached();
+  });
+});
+
 test.describe("by-topic mode", () => {
   const unit7 = SYLLABUS.find((u) => u.unit === 7)!;
 
@@ -144,7 +173,7 @@ test.describe("by-topic mode", () => {
   });
 
   test("lists every sub-topic of the chosen unit with its question count", async ({ page }) => {
-    await expect(page.getByRole("checkbox")).toHaveCount(unit7.topics.length);
+    await expect(scopeBoxes(page)).toHaveCount(unit7.topics.length);
     for (const t of unit7.topics)
       await expect(page.locator("label", { has: topicBox(page, t.id) })).toContainText(`${topicCount(t.id)} questions`);
   });
@@ -176,7 +205,7 @@ test.describe("by-topic mode", () => {
     await page.getByRole("button", { name: "Clear" }).click();
     await unitSelect(page).selectOption("2");
     const unit2 = SYLLABUS[1];
-    await expect(page.getByRole("checkbox")).toHaveCount(unit2.topics.length);
+    await expect(scopeBoxes(page)).toHaveCount(unit2.topics.length);
     for (const t of unit2.topics) await expect(topicBox(page, t.id)).toBeChecked();
     await expect(available(page)).toHaveText(`${unitCount(2)} available`);
   });

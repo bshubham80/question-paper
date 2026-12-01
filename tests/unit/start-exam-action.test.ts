@@ -22,7 +22,7 @@ vi.mock("next/navigation", () => ({
 
 const { startExamAction } = await import("@/app/actions");
 
-const valid: ExamConfig = { mode: "subject", units: [1, 7], topics: [], kind: "both", setup: "balanced", count: 25, timeLimitSec: 1800 };
+const valid: ExamConfig = { mode: "subject", units: [1, 7], topics: [], kind: "both", mistakesOnly: false, setup: "balanced", count: 25, timeLimitSec: 1800 };
 
 async function run(overrides: Partial<ExamConfig>) {
   try {
@@ -77,6 +77,16 @@ describe("startExamAction — valid input", () => {
   it("non-numerical exams keep the chosen paper setup", async () => {
     await run({ kind: "non-numerical", setup: "assertion" });
     expect(createAttempt.mock.calls[0][0].setup).toBe("assertion");
+  });
+
+  it("passes the mistakes-only option through", async () => {
+    await run({ mistakesOnly: true });
+    expect(createAttempt.mock.calls[0][0].mistakesOnly).toBe(true);
+  });
+
+  it("treats anything but true as not mistakes-only", async () => {
+    await run({ mistakesOnly: "yes" as unknown as boolean });
+    expect(createAttempt.mock.calls[0][0].mistakesOnly).toBe(false);
   });
 
   it("treats a missing question type as both", async () => {

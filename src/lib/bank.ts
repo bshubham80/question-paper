@@ -37,10 +37,11 @@ export interface BankSummary {
   }[];
 }
 
-export function bankSummary(): BankSummary {
+/** Counts for `questions` (the whole bank by default). */
+export function bankSummary(questions: Question[] = ALL_QUESTIONS): BankSummary {
   const byTopic = new Map<string, number>();
   const numericalByTopic = new Map<string, number>();
-  for (const q of ALL_QUESTIONS) {
+  for (const q of questions) {
     byTopic.set(q.topic, (byTopic.get(q.topic) ?? 0) + 1);
     if (q.numerical) numericalByTopic.set(q.topic, (numericalByTopic.get(q.topic) ?? 0) + 1);
   }

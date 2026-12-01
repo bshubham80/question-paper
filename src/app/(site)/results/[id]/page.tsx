@@ -65,7 +65,7 @@ export default async function ResultsPage({ params }: { params: Promise<{ id: st
           </Link>
           <h1 className="mt-1 font-serif text-2xl font-semibold">{describeScope(attempt)}</h1>
           <p className="text-sm text-muted">
-            {formatDateTime(attempt.startedAt)} · {examSetupLabel(attempt.kind, attempt.setup)} ·{" "}
+            {formatDateTime(attempt.startedAt)} · {examSetupLabel(attempt.kind, attempt.setup, attempt.mistakesOnly)} ·{" "}
             {attempt.timeLimitSec ? `${Math.round(attempt.timeLimitSec / 60)} min limit` : "untimed"}
           </p>
         </div>

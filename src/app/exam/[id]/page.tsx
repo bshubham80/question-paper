@@ -24,7 +24,7 @@ export default async function ExamPage({ params }: { params: Promise<{ id: strin
     <ExamClient
       attemptId={id}
       title={describeScope(attempt)}
-      subtitle={`${examSetupLabel(attempt.kind, attempt.setup)} · ${attempt.total} questions`}
+      subtitle={`${examSetupLabel(attempt.kind, attempt.setup, attempt.mistakesOnly)} · ${attempt.total} questions`}
       questions={questions}
       startedAt={attempt.startedAt}
       serverNow={serverNow()}

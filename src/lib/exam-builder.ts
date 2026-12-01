@@ -6,6 +6,7 @@ export interface ExamConfig {
   units: number[]; // subject mode: selected units; topic mode: exactly one
   topics: string[]; // topic mode: chosen sub-topic ids of that unit; empty = the whole unit
   kind: QuestionKind;
+  mistakesOnly?: boolean; // only questions whose latest answer was wrong
   setup: Setup;
   count: number;
   timeLimitSec: number | null;
@@ -50,6 +51,16 @@ function shuffle<T>(arr: T[], rng: () => number): T[] {
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a;
+}
+
+/**
+ * Questions whose most recent answer was wrong. `answers` must be in the order they were given;
+ * skipped questions are left out, so they neither add nor clear a mistake.
+ */
+export function latestMistakes(answers: { questionId: string; isCorrect: boolean }[]): Set<string> {
+  const last = new Map<string, boolean>();
+  for (const a of answers) last.set(a.questionId, a.isCorrect);
+  return new Set([...last].filter(([, ok]) => !ok).map(([id]) => id));
 }
 
 export function matchesKind(q: Question, kind: QuestionKind): boolean {

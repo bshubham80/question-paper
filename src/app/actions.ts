@@ -26,7 +26,7 @@ export async function startExamAction(config: ExamConfig): Promise<{ error: stri
   try {
     // Every topic of the unit ticked is the same exam as the whole unit.
     const wholeUnit = topics.length === unitTopics.size;
-    id = await createAttempt({ ...config, units, topics: wholeUnit ? [] : topics, kind, setup, count, timeLimitSec });
+    id = await createAttempt({ ...config, units, topics: wholeUnit ? [] : topics, kind, mistakesOnly: config.mistakesOnly === true, setup, count, timeLimitSec });
   } catch (e) {
     return { error: (e as Error).message };
   }

@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS attempts (
   topic          TEXT,                 -- topic mode: JSON array of sub-topic ids (older rows: one id); NULL = whole unit
   setup          TEXT NOT NULL,
   kind           TEXT,                 -- 'numerical' | 'non-numerical'; NULL = both
+  mistakes       INTEGER,              -- 1 = drawn only from questions answered wrong last time
   question_ids   TEXT NOT NULL,        -- JSON array, in exam order
   time_limit_sec INTEGER,              -- NULL = untimed
   started_at     TEXT NOT NULL,        -- ISO 8601 UTC
@@ -40,6 +41,7 @@ CREATE TABLE IF NOT EXISTS attempt_answers (
 async function migrate(c: Client): Promise<void> {
   const cols = await c.execute("PRAGMA table_info(attempts)");
   if (!cols.rows.some((r) => r.name === "kind")) await c.execute("ALTER TABLE attempts ADD COLUMN kind TEXT");
+  if (!cols.rows.some((r) => r.name === "mistakes")) await c.execute("ALTER TABLE attempts ADD COLUMN mistakes INTEGER");
 }
 
 let client: Client | null = null;

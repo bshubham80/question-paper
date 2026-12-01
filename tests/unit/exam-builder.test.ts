@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ALL_QUESTIONS, getQuestion } from "@/lib/bank";
-import { buildExam, examPool, type ExamConfig } from "@/lib/exam-builder";
+import { buildExam, examPool, latestMistakes, type ExamConfig } from "@/lib/exam-builder";
 import type { QType, Question } from "@/lib/types";
 
 const ALL_UNITS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
@@ -219,5 +219,25 @@ describe("buildExam — question type", () => {
   it("caps a numerical exam at the numerical questions available", () => {
     const pool = examPool(ALL_QUESTIONS, { mode: "subject", units: [9], topics: [], kind: "numerical" });
     expect(buildExam(ALL_QUESTIONS, config({ units: [9], kind: "numerical", count: 100 }), new Set(), seeded(1))).toHaveLength(pool.length);
+  });
+});
+
+describe("latestMistakes", () => {
+  const a = (questionId: string, isCorrect: boolean) => ({ questionId, isCorrect });
+
+  it("keeps questions whose latest answer was wrong", () => {
+    expect(latestMistakes([a("q1", false), a("q2", true)])).toEqual(new Set(["q1"]));
+  });
+
+  it("drops a mistake once it is answered correctly later", () => {
+    expect(latestMistakes([a("q1", false), a("q1", true)])).toEqual(new Set());
+  });
+
+  it("brings a question back when a later answer is wrong", () => {
+    expect(latestMistakes([a("q1", true), a("q1", false)])).toEqual(new Set(["q1"]));
+  });
+
+  it("is empty with no history", () => {
+    expect(latestMistakes([])).toEqual(new Set());
   });
 });

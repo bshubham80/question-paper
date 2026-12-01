@@ -34,10 +34,15 @@ export const KIND_LABELS: Record<QuestionKind, { label: string; description: str
 };
 
 /** "Balanced Mix", "Non-numerical only · Balanced Mix", or just "Numerical only" (no paper setup there). */
-export function examSetupLabel(kind: QuestionKind, setup: Setup): string {
-  if (kind === "numerical") return KIND_LABELS.numerical.label;
-  return kind === "both" ? SETUPS[setup].label : `${KIND_LABELS[kind].label} · ${SETUPS[setup].label}`;
+export function examSetupLabel(kind: QuestionKind, setup: Setup, mistakesOnly = false): string {
+  const label =
+    kind === "numerical" ? KIND_LABELS.numerical.label
+    : kind === "both" ? SETUPS[setup].label
+    : `${KIND_LABELS[kind].label} · ${SETUPS[setup].label}`;
+  return mistakesOnly ? `${MISTAKES_LABEL} · ${label}` : label;
 }
+
+export const MISTAKES_LABEL = "Retry mistakes";
 
 /** Real-exam pace: Paper 2 is 100 questions in 120 minutes. */
 export const SECONDS_PER_QUESTION = 72;

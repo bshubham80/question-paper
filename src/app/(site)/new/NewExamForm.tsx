@@ -18,10 +18,13 @@ function ofKind(c: { count: number; numerical: number }, kind: QuestionKind): nu
 
 export function NewExamForm({
   summary,
+  mistakes,
   initialUnit,
   initialTopics,
 }: {
   summary: BankSummary;
+  /** Same counts, for questions whose latest answer was wrong. */
+  mistakes: BankSummary;
   initialUnit?: number;
   initialTopics?: string[];
 }) {
@@ -36,6 +39,7 @@ export function NewExamForm({
     return picked.length ? picked : valid;
   });
   const [kind, setKind] = useState<QuestionKind>("both");
+  const [mistakesOnly, setMistakesOnly] = useState(false);
   const [setup, setSetup] = useState<Setup>("balanced");
   const [count, setCount] = useState(25);
   const [timer, setTimer] = useState<Timer>("pace");
@@ -43,15 +47,21 @@ export function NewExamForm({
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
 
-  // Questions in the current unit/topic selection, split by kind.
-  const selection = useMemo(() => {
-    const picked =
-      mode === "subject"
-        ? summary.units.filter((u) => units.includes(u.unit))
-        : (summary.units.find((u) => u.unit === topicUnit)?.topics.filter((t) => topics.includes(t.id)) ?? []);
-    return picked.reduce((s, x) => ({ count: s.count + x.count, numerical: s.numerical + x.numerical }), { count: 0, numerical: 0 });
-  }, [mode, units, topicUnit, topics, summary]);
+  // Questions in the current unit/topic selection, split by kind: the whole bank and just the mistakes.
+  const [bankSel, mistakeSel] = useMemo(
+    () =>
+      [summary, mistakes].map((src) => {
+        const picked =
+          mode === "subject"
+            ? src.units.filter((u) => units.includes(u.unit))
+            : (src.units.find((u) => u.unit === topicUnit)?.topics.filter((t) => topics.includes(t.id)) ?? []);
+        return picked.reduce((s, x) => ({ count: s.count + x.count, numerical: s.numerical + x.numerical }), { count: 0, numerical: 0 });
+      }),
+    [mode, units, topicUnit, topics, summary, mistakes],
+  );
+  const selection = mistakesOnly ? mistakeSel : bankSel;
   const available = ofKind(selection, kind);
+  const mistakeCount = ofKind(mistakeSel, kind);
 
   const effectiveCount = Math.min(count, available);
   const timeLimitSec =
@@ -74,6 +84,7 @@ export function NewExamForm({
         units: mode === "subject" ? units : [topicUnit],
         topics: mode === "topic" ? topics : [],
         kind,
+        mistakesOnly,
         setup,
         count: effectiveCount,
         timeLimitSec,
@@ -228,6 +239,24 @@ export function NewExamForm({
             </label>
           ))}
         </div>
+        <label
+          className={`mt-3 flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border px-3 py-2 text-sm ${
+            mistakesOnly ? "border-brand bg-brand-soft" : "border-line"
+          } ${mistakeCount || mistakesOnly ? "" : "cursor-not-allowed opacity-50"}`}
+        >
+          <input
+            type="checkbox"
+            className="h-5 w-5 shrink-0 accent-brand"
+            checked={mistakesOnly}
+            disabled={!mistakeCount && !mistakesOnly}
+            onChange={() => setMistakesOnly((v) => !v)}
+          />
+          <span className="min-w-0 flex-1 leading-snug">
+            <span className="font-medium">Only questions I got wrong last time</span>
+            <span className="block text-xs text-muted">Questions whose most recent answer was wrong, from the units and type above.</span>
+          </span>
+          <span className="text-xs tabular-nums text-muted">{mistakeCount}</span>
+        </label>
       </section>
 
       {/* 3. Paper setup — not for numerical exams: nearly every numerical question is a direct MCQ. */}
@@ -321,7 +350,7 @@ export function NewExamForm({
         {error && <p className="rounded-lg bg-bad-soft px-4 py-2 text-sm text-bad">{error}</p>}
         <div className="flex items-center justify-between gap-3">
           <span className="hidden text-sm text-muted sm:inline">
-            {examSetupLabel(kind, setup)} · {timeLimitSec ? `${Math.round(timeLimitSec / 60)} min` : "untimed"}
+            {examSetupLabel(kind, setup, mistakesOnly)} · {timeLimitSec ? `${Math.round(timeLimitSec / 60)} min` : "untimed"}
           </span>
           <button type="button" className="btn-primary w-full py-3 sm:w-auto sm:px-6 sm:py-2.5" onClick={submit} disabled={pending || !available}>
             {pending ? "Preparing exam…" : `Start exam · ${effectiveCount} questions`}

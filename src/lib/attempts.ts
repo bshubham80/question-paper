@@ -2,7 +2,7 @@ import "server-only";
 import type { Row } from "@libsql/client";
 import { db } from "./db";
 import { ALL_QUESTIONS, getQuestion } from "./bank";
-import { buildExam, type ExamConfig } from "./exam-builder";
+import { buildExam, latestMistakes, type ExamConfig } from "./exam-builder";
 import type { Letter, QuestionKind, Setup } from "./types";
 
 /** Per-question state kept by the exam screen and autosaved. */
@@ -20,6 +20,7 @@ export interface Attempt {
   units: number[];
   topics: string[]; // topic mode: chosen sub-topics; empty = whole unit
   kind: QuestionKind;
+  mistakesOnly: boolean;
   setup: Setup;
   questionIds: string[];
   timeLimitSec: number | null;
@@ -55,6 +56,7 @@ function toAttempt(r: Row): Attempt {
     units: JSON.parse(String(r.units)),
     topics: parseTopics(r.topic as string | null),
     kind: ((r.kind as string | null) ?? "both") as QuestionKind,
+    mistakesOnly: Number(r.mistakes) === 1,
     setup: r.setup as Setup,
     questionIds: JSON.parse(String(r.question_ids)),
     timeLimitSec: r.time_limit_sec == null ? null : Number(r.time_limit_sec),
@@ -73,19 +75,23 @@ export async function createAttempt(config: ExamConfig): Promise<string> {
   const client = await db();
   const seenRows = await client.execute("SELECT DISTINCT question_id FROM attempt_answers");
   const seen = new Set(seenRows.rows.map((r) => String(r.question_id)));
-  const ids = buildExam(ALL_QUESTIONS, config, seen);
-  if (!ids.length) throw new Error("No questions available for this selection.");
+  const mistakes = config.mistakesOnly ? await mistakeIds() : null;
+  const pool = mistakes ? ALL_QUESTIONS.filter((q) => mistakes.has(q.id)) : ALL_QUESTIONS;
+  const ids = buildExam(pool, config, seen);
+  if (!ids.length)
+    throw new Error(mistakes ? "No questions you got wrong match this selection." : "No questions available for this selection.");
 
   const id = crypto.randomUUID();
   await client.execute({
-    sql: `INSERT INTO attempts (id, mode, units, topic, kind, setup, question_ids, time_limit_sec, started_at, total)
-          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    sql: `INSERT INTO attempts (id, mode, units, topic, kind, mistakes, setup, question_ids, time_limit_sec, started_at, total)
+          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     args: [
       id,
       config.mode,
       JSON.stringify(config.units),
       config.topics.length ? JSON.stringify(config.topics) : null,
       config.kind === "both" ? null : config.kind,
+      config.mistakesOnly ? 1 : null,
       config.setup,
       JSON.stringify(ids),
       config.timeLimitSec,
@@ -94,6 +100,16 @@ export async function createAttempt(config: ExamConfig): Promise<string> {
     ],
   });
   return id;
+}
+
+/** Questions whose most recent answer, across all submitted exams, was wrong. */
+export async function mistakeIds(): Promise<Set<string>> {
+  const client = await db();
+  const res = await client.execute(
+    `SELECT aa.question_id, aa.is_correct FROM attempt_answers aa JOIN attempts a ON a.id = aa.attempt_id
+     WHERE aa.chosen IS NOT NULL ORDER BY a.started_at, aa.position`,
+  );
+  return latestMistakes(res.rows.map((r) => ({ questionId: String(r.question_id), isCorrect: Number(r.is_correct) === 1 })));
 }
 
 export async function getAttempt(id: string): Promise<Attempt | null> {
